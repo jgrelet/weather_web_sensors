@@ -1,4 +1,4 @@
-from machine import Pin
+from machine import Pin, disable_irq, enable_irq
 
 
 class RainGaugeSensor:
@@ -15,10 +15,15 @@ class RainGaugeSensor:
         self._total_tips += 1
 
     def read(self):
-        tips = self._tips
-        self._tips = 0
+        irq_state = disable_irq()
+        try:
+            tips = self._tips
+            total_tips = self._total_tips
+            self._tips = 0
+        finally:
+            enable_irq(irq_state)
         return {
             "rain_tips": tips,
             "rain_mm": round(tips * self._mm_per_tip, 3),
-            "rain_mm_total": round(self._total_tips * self._mm_per_tip, 3),
+            "rain_mm_total": round(total_tips * self._mm_per_tip, 3),
         }

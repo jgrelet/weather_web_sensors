@@ -1,0 +1,40 @@
+{
+  "commands": [
+    {
+      "command": "file.insert_mesh",
+      "params": {
+        "path": "C:/Users/jgrelet/Projects/Github/jgrelet/micropython/Pico2/weather_web_sensors/hardware/Boitier electronique/BME680 clip PETG/corps_source.stl"
+      }
+    },
+    {
+      "command": "mesh.convert",
+      "params": {
+        "body": "corps_source",
+        "tolerance": 0.005,
+        "name": "Conversion corps original"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Clip PETG",
+        "tools": [
+          "corps_source"
+        ],
+        "operation": "join",
+        "name": "Boitier avec clip integre"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Clip PETG",
+        "name": "BME680 clip PETG"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    }
+  ]
+}

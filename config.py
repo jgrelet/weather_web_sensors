@@ -1,39 +1,36 @@
 TRANSPORT_MODE = "hc-12"  # "wifi" or "hc-12"
 
 SENSORS = {
-    # Primary weather station bus (I2C1): SSD1306 + DS3231 + BME680
-    "i2c": {
-        "id": 1,
-        "sda_pin": 2,
-        "scl_pin": 3,
-        "freq": 200000,
-    },
-    # Auxiliary bus (I2C0): AHT20 + BME280
-    "i2c_aux": {
-        "id": 0,
-        "sda_pin": 4,
-        "scl_pin": 5,
-        "freq": 200000,
-    },
+    # XIAO ESP32C3: D4/GPIO6 SDA, D5/GPIO7 SCL.
+    "i2c": {"id": 0, "sda_pin": 6, "scl_pin": 7, "freq": 100000},
     "display": {
         "enabled": True,
         "share_sensor_i2c": True,
-        "id": 1,
-        "sda_pin": 2,
-        "scl_pin": 3,
-        "freq": 200000,
         "addr": 0x3C,
+        "width": 128,
+        "height": 64,
         "boot_message_seconds": 2,
+        "power": {
+            "enabled": True,
+            "pin": 2,  # D0; external pull-up required (boot strapping pin).
+            "active_high": False,
+            "startup_ms": 100,
+            "retry_ms": 5000,
+        },
         "presence_sensor": {
             "enabled": True,
-            # RP2350 digital inputs are avoided here because erratum E9 can keep a
-            # high-impedance PIR output in the undefined voltage region.
-            "input_mode": "adc",
-            "pin": 27,
-            "threshold_volts": 2.4,
+            "pin": 10,
             "pull": None,
             "hold_seconds": 20,
         },
+    },
+    "ina228": {
+        "enabled": True,
+        "address": 0x40,
+        "shunt_ohms": 0.015,
+        "max_current_a": 2.0,
+        "poll_interval_ms": 1000,
+        "retry_interval_ms": 10000,
     },
     "bme680": {
         "enabled": True,
@@ -41,14 +38,6 @@ SENSORS = {
         "temp_offset_c": 0.0,
         "humidity_offset_pct": 0.0,
         "pressure_offset_hpa": 0.0,
-    },
-    "bme280": {
-        "enabled": True,
-        "address": 0x77,
-    },
-    "aht20": {
-        "enabled": True,
-        "address": 0x38,
     },
     "rtc": {
         "enabled": True,
@@ -58,24 +47,21 @@ SENSORS = {
         "enabled": True,
         "address": 0x57,  # AT24C32 commonly bundled with DS3231 modules.
     },
-    "dht22": {
-        "enabled": True,
-        "pin": 13,
-        "min_interval_ms": 2000,
-    },
     "wind_speed": {
         "enabled": True,
-        "pin": 14,
+        "pin": 4,
         "pull_up": True,
         "kmh_per_hz": 2.4,
     },
     "wind_dir": {
         "enabled": True,
-        "adc_pin": 26,
+        "adc_pin": 3,
+        "attenuation_db": 11,
+        "lookup": None,  # [(read_u16 upper threshold, degrees, cardinal), ...]
     },
     "rain_gauge": {
         "enabled": True,
-        "pin": 15,
+        "pin": 5,
         "pull_up": True,
         "mm_per_tip": 0.2794,
     },
@@ -87,7 +73,7 @@ EXPORTS = {
         "broker": "192.168.1.70",
         "port": 1883,
         "topic": "weather/sensors",
-        "client_id": "pico2-weather",
+        "client_id": "xiao-c3-weather",
         "user": None,
         "password": None,
         "keepalive": 60,
@@ -102,8 +88,8 @@ EXPORTS = {
     "hc12": {
         "enabled": True,
         "uart_id": 0,
-        "tx_pin": 0,
-        "rx_pin": 1,
+        "tx_pin": 21,
+        "rx_pin": 20,
         "baudrate": 9600,
         "prefix": "JSON",
         "chunk_size": 64,
@@ -121,6 +107,7 @@ EXPORTS = {
 }
 
 APP = {
+    "status_led_pin": None,
     "timezone": {
         "name": "Europe/Paris",
         "standard_offset_minutes": 60,

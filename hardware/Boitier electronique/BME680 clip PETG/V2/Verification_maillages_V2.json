@@ -1,0 +1,70 @@
+{
+  "Boitier_BME680_clip_V2.stl": {
+    "triangles": 1136,
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -10.35,
+        10.35
+      ],
+      [
+        -15.8,
+        3.5
+      ],
+      [
+        0.0,
+        22.6
+      ]
+    ]
+  },
+  "Clip_essai_V2_14x5.stl": {
+    "triangles": 620,
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -9.0,
+        9.0
+      ],
+      [
+        -15.8,
+        -3.3
+      ],
+      [
+        -0.0,
+        16.0
+      ]
+    ]
+  },
+  "Capot_plein_V2.stl": {
+    "triangles": 44,
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        22.65,
+        41.35
+      ],
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        -0.0,
+        0.8
+      ]
+    ]
+  },
+  "BME680_V2_plateau.3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 2
+  },
+  "Clip_essai_V2_14x5.3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 1
+  }
+}

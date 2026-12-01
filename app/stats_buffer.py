@@ -27,6 +27,8 @@ class CircularStatsBuffer:
 
         self._sample_count += 1
         for key, value in sample.items():
+            if key.startswith(("energy_", "power_", "supply_")):
+                continue
             self._latest[key] = value
             if not self._is_numeric(value) or key in self.EXCLUDED_NUMERIC_KEYS:
                 continue

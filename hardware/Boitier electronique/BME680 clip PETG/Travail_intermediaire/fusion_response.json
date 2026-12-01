@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n    \"message\": \"{\\\"Boitier_BME680_clip_PETG.stl\\\": true, \\\"Clip_essai_14x5_PETG.stl\\\": true, \\\"Couvercle_BME680_original.stl\\\": true, \\\"BME680_clip_plateau_Fusion.3mf\\\": true, \\\"Clip_essai_14x5_Fusion.3mf\\\": true}\\n\",\n    \"success\": true\n}",
+          "type": "text"
+        }
+      ]
+    }
+  }
+]

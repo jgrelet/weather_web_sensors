@@ -1,0 +1,465 @@
+{
+  "pcb_hole_count": 60,
+  "verified_board_positions": [
+    {
+      "x_start_mm": 17.5,
+      "y_start_mm": 7,
+      "horizontal_center_mm": 40,
+      "hole_centers_mm": [
+        [
+          17.5,
+          7
+        ],
+        [
+          63.5,
+          7
+        ],
+        [
+          17.5,
+          73
+        ],
+        [
+          63.5,
+          73
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 17.5,
+      "y_start_mm": 12,
+      "horizontal_center_mm": 45,
+      "hole_centers_mm": [
+        [
+          17.5,
+          12
+        ],
+        [
+          63.5,
+          12
+        ],
+        [
+          17.5,
+          78
+        ],
+        [
+          63.5,
+          78
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 17.5,
+      "y_start_mm": 17,
+      "horizontal_center_mm": 50,
+      "hole_centers_mm": [
+        [
+          17.5,
+          17
+        ],
+        [
+          63.5,
+          17
+        ],
+        [
+          17.5,
+          83
+        ],
+        [
+          63.5,
+          83
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 17.5,
+      "y_start_mm": 22,
+      "horizontal_center_mm": 55,
+      "hole_centers_mm": [
+        [
+          17.5,
+          22
+        ],
+        [
+          63.5,
+          22
+        ],
+        [
+          17.5,
+          88
+        ],
+        [
+          63.5,
+          88
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 17.5,
+      "y_start_mm": 27,
+      "horizontal_center_mm": 60,
+      "hole_centers_mm": [
+        [
+          17.5,
+          27
+        ],
+        [
+          63.5,
+          27
+        ],
+        [
+          17.5,
+          93
+        ],
+        [
+          63.5,
+          93
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 40.5,
+      "y_start_mm": 7,
+      "horizontal_center_mm": 40,
+      "hole_centers_mm": [
+        [
+          40.5,
+          7
+        ],
+        [
+          86.5,
+          7
+        ],
+        [
+          40.5,
+          73
+        ],
+        [
+          86.5,
+          73
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 40.5,
+      "y_start_mm": 12,
+      "horizontal_center_mm": 45,
+      "hole_centers_mm": [
+        [
+          40.5,
+          12
+        ],
+        [
+          86.5,
+          12
+        ],
+        [
+          40.5,
+          78
+        ],
+        [
+          86.5,
+          78
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 40.5,
+      "y_start_mm": 17,
+      "horizontal_center_mm": 50,
+      "hole_centers_mm": [
+        [
+          40.5,
+          17
+        ],
+        [
+          86.5,
+          17
+        ],
+        [
+          40.5,
+          83
+        ],
+        [
+          86.5,
+          83
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 40.5,
+      "y_start_mm": 22,
+      "horizontal_center_mm": 55,
+      "hole_centers_mm": [
+        [
+          40.5,
+          22
+        ],
+        [
+          86.5,
+          22
+        ],
+        [
+          40.5,
+          88
+        ],
+        [
+          86.5,
+          88
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 40.5,
+      "y_start_mm": 27,
+      "horizontal_center_mm": 60,
+      "hole_centers_mm": [
+        [
+          40.5,
+          27
+        ],
+        [
+          86.5,
+          27
+        ],
+        [
+          40.5,
+          93
+        ],
+        [
+          86.5,
+          93
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 63.5,
+      "y_start_mm": 7,
+      "horizontal_center_mm": 40,
+      "hole_centers_mm": [
+        [
+          63.5,
+          7
+        ],
+        [
+          109.5,
+          7
+        ],
+        [
+          63.5,
+          73
+        ],
+        [
+          109.5,
+          73
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 63.5,
+      "y_start_mm": 12,
+      "horizontal_center_mm": 45,
+      "hole_centers_mm": [
+        [
+          63.5,
+          12
+        ],
+        [
+          109.5,
+          12
+        ],
+        [
+          63.5,
+          78
+        ],
+        [
+          109.5,
+          78
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 63.5,
+      "y_start_mm": 17,
+      "horizontal_center_mm": 50,
+      "hole_centers_mm": [
+        [
+          63.5,
+          17
+        ],
+        [
+          109.5,
+          17
+        ],
+        [
+          63.5,
+          83
+        ],
+        [
+          109.5,
+          83
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 63.5,
+      "y_start_mm": 22,
+      "horizontal_center_mm": 55,
+      "hole_centers_mm": [
+        [
+          63.5,
+          22
+        ],
+        [
+          109.5,
+          22
+        ],
+        [
+          63.5,
+          88
+        ],
+        [
+          109.5,
+          88
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 63.5,
+      "y_start_mm": 27,
+      "horizontal_center_mm": 60,
+      "hole_centers_mm": [
+        [
+          63.5,
+          27
+        ],
+        [
+          109.5,
+          27
+        ],
+        [
+          63.5,
+          93
+        ],
+        [
+          109.5,
+          93
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 86.5,
+      "y_start_mm": 7,
+      "horizontal_center_mm": 40,
+      "hole_centers_mm": [
+        [
+          86.5,
+          7
+        ],
+        [
+          132.5,
+          7
+        ],
+        [
+          86.5,
+          73
+        ],
+        [
+          132.5,
+          73
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 86.5,
+      "y_start_mm": 12,
+      "horizontal_center_mm": 45,
+      "hole_centers_mm": [
+        [
+          86.5,
+          12
+        ],
+        [
+          132.5,
+          12
+        ],
+        [
+          86.5,
+          78
+        ],
+        [
+          132.5,
+          78
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 86.5,
+      "y_start_mm": 17,
+      "horizontal_center_mm": 50,
+      "hole_centers_mm": [
+        [
+          86.5,
+          17
+        ],
+        [
+          132.5,
+          17
+        ],
+        [
+          86.5,
+          83
+        ],
+        [
+          132.5,
+          83
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 86.5,
+      "y_start_mm": 22,
+      "horizontal_center_mm": 55,
+      "hole_centers_mm": [
+        [
+          86.5,
+          22
+        ],
+        [
+          132.5,
+          22
+        ],
+        [
+          86.5,
+          88
+        ],
+        [
+          132.5,
+          88
+        ]
+      ]
+    },
+    {
+      "x_start_mm": 86.5,
+      "y_start_mm": 27,
+      "horizontal_center_mm": 60,
+      "hole_centers_mm": [
+        [
+          86.5,
+          27
+        ],
+        [
+          132.5,
+          27
+        ],
+        [
+          86.5,
+          93
+        ],
+        [
+          132.5,
+          93
+        ]
+      ]
+    }
+  ]
+}

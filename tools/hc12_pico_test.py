@@ -2,8 +2,8 @@ from machine import Pin, UART
 import time
 
 UART_ID = 0
-TX_PIN = 0
-RX_PIN = 1
+TX_PIN = 21
+RX_PIN = 20
 BAUDRATE = 9600
 SEND_INTERVAL_MS = 2000
 MAX_RX_BUFFER_BYTES = 512
@@ -13,7 +13,7 @@ last_send = time.ticks_add(time.ticks_ms(), -SEND_INTERVAL_MS)
 counter = 0
 rx_buffer = bytearray()
 
-print("HC-12 Pico test on UART{} TX=GP{} RX=GP{} baud={}".format(UART_ID, TX_PIN, RX_PIN, BAUDRATE))
+print("HC-12 XIAO ESP32C3 test on UART{} TX=GP{} RX=GP{} baud={}".format(UART_ID, TX_PIN, RX_PIN, BAUDRATE))
 print("Loop sends PING_PICO and replies ACK_PICO to complete PING_RPI lines.")
 
 while True:

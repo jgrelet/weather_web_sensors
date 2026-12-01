@@ -34,7 +34,8 @@ def set_wlan(led_onboard):
    
     wlan = start_wlan()
     while wlan.isconnected() == False:
-        led_onboard.value(1)
+        if led_onboard is not None:
+            led_onboard.value(1)
         print('Connecting...')
         time.sleep(1)
     ip = wlan.ifconfig()[0]

@@ -1,33 +1,17 @@
-from machine import ADC
+from machine import ADC, Pin
 
 
 class WindDirectionSensor:
-    # ADC thresholds for common 16-position wind vanes.
-    LOOKUP = [
-        (150, 112.5, "ESE"),
-        (350, 67.5, "ENE"),
-        (550, 90.0, "E"),
-        (800, 157.5, "SSE"),
-        (1050, 135.0, "SE"),
-        (1300, 202.5, "SSW"),
-        (1600, 180.0, "S"),
-        (1900, 22.5, "NNE"),
-        (2200, 45.0, "NE"),
-        (2500, 247.5, "WSW"),
-        (2800, 225.0, "SW"),
-        (3100, 337.5, "NNW"),
-        (3400, 0.0, "N"),
-        (3750, 292.5, "WNW"),
-        (4050, 315.0, "NW"),
-        (65535, 270.0, "W"),
-    ]
-
-    def __init__(self, adc_pin=26):
-        self._adc = ADC(adc_pin)
+    def __init__(self, adc_pin=3, attenuation_db=11, lookup=None):
+        self._adc = ADC(Pin(adc_pin))
+        attenuation = {0: ADC.ATTN_0DB, 2.5: ADC.ATTN_2_5DB,
+                       6: ADC.ATTN_6DB, 11: ADC.ATTN_11DB}
+        self._adc.atten(attenuation[attenuation_db])
+        self._lookup = lookup or []
 
     def read(self):
         value = self._adc.read_u16()
-        for threshold, degrees, cardinal in self.LOOKUP:
+        for threshold, degrees, cardinal in self._lookup:
             if value <= threshold:
                 return {
                     "wind_dir_raw": value,
@@ -36,6 +20,6 @@ class WindDirectionSensor:
                 }
         return {
             "wind_dir_raw": value,
-            "wind_dir_deg": 0.0,
-            "wind_dir_cardinal": "N",
+            "wind_dir_deg": None,
+            "wind_dir_cardinal": "-",
         }

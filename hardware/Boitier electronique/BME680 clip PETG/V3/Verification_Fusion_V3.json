@@ -1,0 +1,85 @@
+{
+  "revision": "V3",
+  "pins": [
+    {
+      "diameter_mm": 1.9999999999999996,
+      "origin_mm": [
+        5.65,
+        -2.6,
+        -3.0000000000000004
+      ]
+    },
+    {
+      "diameter_mm": 1.9999999999999996,
+      "origin_mm": [
+        -5.65,
+        -2.6,
+        -3.0000000000000004
+      ]
+    }
+  ],
+  "case_solid_count": 1,
+  "lid_solid_count": 1,
+  "case_volume_mm3": 2363.7578877373035,
+  "lid_volume_mm3": 367.76805907220165,
+  "clip_volume_mm3": 1687.2070782460407,
+  "closed_overlap_mm3": 0,
+  "support_overlap_mm3": 0,
+  "slide_without_catch": [
+    {
+      "offset_y_mm": -18,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -16,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -14,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -12,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -10,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -8,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -6,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -4,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": -2,
+      "overlap_mm3": 0
+    },
+    {
+      "offset_y_mm": 0,
+      "overlap_mm3": 0
+    }
+  ],
+  "closed_after_restoring_catch_mm3": 0,
+  "issues": [],
+  "centre_thickness_mm": 1.2,
+  "edge_thickness_mm": 0.8,
+  "guide_opening_mm": 1.2,
+  "tongue_length_mm": 8.5,
+  "tongue_width_mm": 1.0,
+  "tongue_relief_mm": 0.5,
+  "catch_lateral_engagement_mm": 0.4,
+  "mechanical_elasticity_tested": false,
+  "pin_base_joined": true,
+  "pin_base_overlap_mm": 0.2,
+  "pins_native_rebuilt": true,
+  "final_closed_overlap_mm3": 0,
+  "final_support_overlap_mm3": 0
+}

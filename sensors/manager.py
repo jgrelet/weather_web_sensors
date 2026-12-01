@@ -1,4 +1,4 @@
-import time
+from app.clock import unix_time
 
 
 class SensorManager:
@@ -7,7 +7,7 @@ class SensorManager:
 
     def read_all(self):
         payload = {
-            "timestamp": time.time(),
+            "timestamp": unix_time(),
         }
         for sensor in self._sensors:
             try:

@@ -11,8 +11,9 @@ Decimal address: 119 | Hex address: 0x77
 
 from machine import I2C, Pin
 
-i2c = I2C(id=1, scl=Pin(3), sda=Pin(2))
-# i2c = I2C(id=0, scl=Pin(5), sda=Pin(4))
+from config import SENSORS
+cfg = SENSORS["i2c"]
+i2c = I2C(cfg["id"], scl=Pin(cfg["scl_pin"]), sda=Pin(cfg["sda_pin"]), freq=cfg["freq"])
 
 print("Scan i2c bus...")
 devices = i2c.scan()

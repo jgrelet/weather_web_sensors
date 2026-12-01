@@ -14,16 +14,15 @@ from machine import I2C, Pin, RTC
 from wlan import set_wlan, start_wlan, stop_wlan, wlan_ip
 from config import APP, EXPORTS, SENSORS, TRANSPORT_MODE
 from sensors import (
-    AHT20Sensor,
     BME680Sensor,
-    BME280Sensor,
-    DHT22Sensor,
     RainGaugeSensor,
     SensorManager,
     WindDirectionSensor,
     WindSpeedSensor,
 )
 from app.display import Display
+from app.energy import EnergyMonitor
+from app.clock import unix_time, unix_gmtime
 from app.exporters import (
     ExportManager,
     Hc12Exporter,
@@ -162,6 +161,7 @@ def _should_sync_ntp(app_cfg, rtc_valid):
 
 def _build_sensor_manager():
     i2c_cfg = SENSORS["i2c"]
+    shared_i2c = _open_i2c_from_cfg(i2c_cfg)
     display_cfg = SENSORS.get("display", {})
     sensor_list = []
 
@@ -169,6 +169,7 @@ def _build_sensor_manager():
     bme_cfg = SENSORS["bme680"]
     if bme_cfg["enabled"]:
         bme = BME680Sensor(
+            i2c=shared_i2c,
             i2c_id=i2c_cfg["id"],
             sda_pin=i2c_cfg["sda_pin"],
             scl_pin=i2c_cfg["scl_pin"],
@@ -179,40 +180,6 @@ def _build_sensor_manager():
             pressure_offset_hpa=bme_cfg["pressure_offset_hpa"],
         )
         sensor_list.append(bme)
-
-    i2c_aux_cfg = SENSORS.get("i2c_aux", i2c_cfg)
-
-    bme280_cfg = SENSORS.get("bme280", {})
-    if bme280_cfg.get("enabled", False):
-        sensor_list.append(
-            BME280Sensor(
-                i2c_id=i2c_aux_cfg["id"],
-                sda_pin=i2c_aux_cfg["sda_pin"],
-                scl_pin=i2c_aux_cfg["scl_pin"],
-                i2c_freq=i2c_aux_cfg["freq"],
-                address=bme280_cfg.get("address", 0x77),
-            )
-        )
-
-    aht20_cfg = SENSORS.get("aht20", {})
-    if aht20_cfg.get("enabled", False):
-        sensor_list.append(
-            AHT20Sensor(
-                i2c_id=i2c_aux_cfg["id"],
-                sda_pin=i2c_aux_cfg["sda_pin"],
-                scl_pin=i2c_aux_cfg["scl_pin"],
-                i2c_freq=i2c_aux_cfg["freq"],
-            )
-        )
-
-    dht22_cfg = SENSORS.get("dht22", {})
-    if dht22_cfg.get("enabled", False):
-        sensor_list.append(
-            DHT22Sensor(
-                pin=dht22_cfg.get("pin", 13),
-                min_interval_ms=dht22_cfg.get("min_interval_ms", 2000),
-            )
-        )
 
     ws_cfg = SENSORS["wind_speed"]
     if ws_cfg["enabled"]:
@@ -226,7 +193,11 @@ def _build_sensor_manager():
 
     wd_cfg = SENSORS["wind_dir"]
     if wd_cfg["enabled"]:
-        sensor_list.append(WindDirectionSensor(adc_pin=wd_cfg["adc_pin"]))
+        sensor_list.append(WindDirectionSensor(
+            adc_pin=wd_cfg["adc_pin"],
+            attenuation_db=wd_cfg.get("attenuation_db", 11),
+            lookup=wd_cfg.get("lookup"),
+        ))
 
     rg_cfg = SENSORS["rain_gauge"]
     if rg_cfg["enabled"]:
@@ -242,7 +213,7 @@ def _build_sensor_manager():
     display_addr = display_cfg.get("addr")
     if display_cfg.get("enabled", True):
         if display_cfg.get("share_sensor_i2c", False):
-            i2c_for_display = bme.i2c if bme else None
+            i2c_for_display = shared_i2c
         else:
             i2c_for_display = I2C(
                 display_cfg.get("id", i2c_cfg["id"]),
@@ -250,7 +221,7 @@ def _build_sensor_manager():
                 scl=Pin(display_cfg.get("scl_pin", i2c_cfg["scl_pin"])),
                 freq=display_cfg.get("freq", i2c_cfg["freq"]),
             )
-    return SensorManager(sensor_list), i2c_for_display, display_addr, display_cfg
+    return SensorManager(sensor_list), i2c_for_display, display_addr, display_cfg, shared_i2c
 
 
 def _send_html(conn, html):
@@ -517,6 +488,11 @@ def _build_web_reading(last_reading, aggregate_reading=None):
     snapshot = dict(last_reading or {})
     if aggregate_reading:
         for key, value in aggregate_reading.items():
+            if key.startswith("energy_window_") or key == "power_window_mean_w":
+                if (snapshot.get("energy_status") == "ok"
+                        and snapshot.get("energy_session") == aggregate_reading.get("energy_session")):
+                    snapshot[key] = value
+                continue
             if (
                 key.startswith("aggregation_")
                 or key.endswith("_mean")
@@ -545,7 +521,7 @@ def _remote_status_payload(runtime_state):
         "wifi_ip": runtime_state.get("wifi_ip"),
         "wifi_remaining_seconds": remaining_seconds,
         "rtc_valid": bool(runtime_state["rtc_valid"]),
-        "pico_time": time.time(),
+        "pico_time": unix_time(),
     }
 
 
@@ -574,7 +550,7 @@ def _handle_remote_command(
         result = _remote_status_payload(runtime_state)
         if action == "set_time":
             utc_epoch = int(command.get("utc"))
-            dt = time.gmtime(utc_epoch)
+            dt = unix_gmtime(utc_epoch)
             RTC().datetime((dt[0], dt[1], dt[2], dt[6], dt[3], dt[4], dt[5], 0))
             if not _save_rtc_to_ds3231(SENSORS["i2c"], rtc_cfg):
                 raise OSError("unable to write DS3231")
@@ -661,15 +637,20 @@ def _send_wifi_completion(hc12_exporter, runtime_state, ok, error=None):
 
 def main():
     gc.collect()
-    led = Pin("LED", Pin.OUT)
+    led_pin = APP.get("status_led_pin")
+    led = Pin(led_pin, Pin.OUT) if led_pin is not None else None
     tz_cfg = get_timezone_config(APP)
 
-    sensors, i2c, display_addr, display_cfg = _build_sensor_manager()
+    sensors, i2c, display_addr, display_cfg, shared_i2c = _build_sensor_manager()
+    energy = EnergyMonitor(shared_i2c, SENSORS.get("ina228", {}))
     display = None
     if i2c:
         try:
             display = Display(
                 i2c,
+                width=display_cfg.get("width", 128),
+                height=display_cfg.get("height", 64),
+                power_cfg=display_cfg.get("power", {}),
                 addr=display_addr,
                 timezone_cfg=tz_cfg,
                 presence_cfg=display_cfg.get("presence_sensor", {}),
@@ -734,7 +715,8 @@ def main():
 
     if display:
         display.show_boot(["Initializing...", "Weather node"])
-    led.value(1)
+    if led is not None:
+        led.value(1)
 
     wifi_enabled = transport_mode == "wifi"
     wlan = None
@@ -776,7 +758,8 @@ def main():
     elif ntp_required:
         print("NTP skipped because Wi-Fi is disabled in HC-12 mode")
 
-    led.value(0)
+    if led is not None:
+        led.value(0)
 
     server = None
     if wifi_enabled:
@@ -815,6 +798,7 @@ def main():
     while True:
         conn = None
         try:
+            energy.poll()
             if display:
                 display.poll()
             if gc.mem_free() < 102000:
@@ -833,6 +817,7 @@ def main():
             ):
                 last_reading, acquisition_duration_ms = _perform_acquisition(sensors, display)
                 last_acquisition_ms = now_ms
+                last_reading.update(energy.snapshot())
                 stats_buffer.add(last_reading)
                 web_reading = _build_web_reading(last_reading, last_aggregate_reading)
                 if aggregation_started_ms is None:
@@ -851,7 +836,7 @@ def main():
                 raw_payload = _build_export_payload(
                     last_reading,
                     "raw",
-                    time.time(),
+                    unix_time(),
                     acquisition_interval_ms // 1000,
                 )
                 raw_route = {
@@ -869,12 +854,13 @@ def main():
                 if time.ticks_diff(now_ms, aggregation_started_ms) >= aggregation_interval_ms:
                     aggregate_reading = stats_buffer.build_snapshot(
                         window_seconds=aggregation_interval_ms // 1000,
-                        closed_at=time.time(),
+                        closed_at=unix_time(),
                     )
+                    aggregate_reading.update(energy.close_window())
                     last_aggregate_reading = _build_export_payload(
                         aggregate_reading,
                         "aggregated",
-                        time.time(),
+                        unix_time(),
                         aggregation_interval_ms // 1000,
                     )
                     web_reading = _build_web_reading(last_reading, last_aggregate_reading)
@@ -906,6 +892,7 @@ def main():
                             _buffer_capacity(acquisition_interval_ms, aggregation_interval_ms)
                         )
                         aggregation_started_ms = now_ms
+                        energy.close_window()
                         print(
                             "Timing profile changed:",
                             runtime_state["profile"],

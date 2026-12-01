@@ -1,0 +1,35 @@
+{
+  "case_volume_mm3": 2171.157373798394,
+  "clip_volume_mm3": 1434.754337017321,
+  "lid_volume_mm3": 227.84808181682894,
+  "fit_pairs": [
+    {
+      "a": "Boitier BME680 avec clip",
+      "b": "Reference support Stevenson - NE PAS IMPRIMER",
+      "overlap_mm3": 0
+    },
+    {
+      "a": "Boitier BME680 avec clip",
+      "b": "Couvercle BME680 original",
+      "overlap_mm3": 0
+    }
+  ],
+  "feature_issues": [],
+  "profile_constrained": true,
+  "pins_constrained": true,
+  "bar_mm": [
+    14,
+    5
+  ],
+  "goutte_pitch_mm": 10,
+  "clearance_total_mm": [
+    0.4,
+    0.3
+  ],
+  "variant_bar_mm": [
+    14.2,
+    5.2
+  ],
+  "variant_clip_volume_mm3": 1441.4743370173214,
+  "variant_restored": true
+}

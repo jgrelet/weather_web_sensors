@@ -1,0 +1,80 @@
+{
+  "Boitier_BME680_clip_PETG.stl": {
+    "triangles": 1080,
+    "bounds": [
+      [
+        -10.35,
+        10.35
+      ],
+      [
+        -16.0,
+        3.5
+      ],
+      [
+        -0.0,
+        22.6
+      ]
+    ],
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "volume_mm3": 2171.201080023706
+  },
+  "Clip_essai_14x5_PETG.stl": {
+    "triangles": 588,
+    "bounds": [
+      [
+        -9.0,
+        9.0
+      ],
+      [
+        -16.0,
+        -3.3
+      ],
+      [
+        -0.0,
+        14.0
+      ]
+    ],
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "volume_mm3": 1434.800949154439
+  },
+  "Couvercle_BME680_original.stl": {
+    "triangles": 48,
+    "bounds": [
+      [
+        22.65,
+        41.35
+      ],
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        -0.0,
+        0.8
+      ]
+    ],
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "volume_mm3": 227.84800000000016
+  },
+  "BME680_clip_plateau_Fusion.3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 2,
+    "bytes": 77702
+  },
+  "Clip_essai_14x5_Fusion.3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 1,
+    "bytes": 13576
+  },
+  "BME680_clip_Fusion.f3d": {
+    "bytes": 1529488,
+    "archive_entries": 38,
+    "zip_error": null
+  }
+}

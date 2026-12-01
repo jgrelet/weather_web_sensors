@@ -1,0 +1,57 @@
+{
+  "commands": [
+    {
+      "command": "file.insert_mesh",
+      "params": {
+        "path": "C:/Users/jgrelet/Projects/Github/jgrelet/micropython/Pico2/weather_web_sensors/hardware/Boitier electronique/BME680 clip PETG/support_reference.stl"
+      }
+    },
+    {
+      "command": "mesh.convert",
+      "params": {
+        "body": "support_reference",
+        "tolerance": 0.005,
+        "name": "Support reference exact"
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "bodies": [
+          "support_reference"
+        ],
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -0.95
+          ],
+          [
+            0,
+            -1,
+            0,
+            -20.04980927
+          ]
+        ],
+        "name": "Position de clipsage"
+      }
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "bodies": [
+          "BME680 clip PETG",
+          "support_reference"
+        ],
+        "budget_s": 30
+      }
+    }
+  ]
+}

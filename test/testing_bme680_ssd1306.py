@@ -21,23 +21,26 @@ i2c = I2C(
     freq=i2c_cfg["freq"],
 )
 
+# Standalone test: hold the configured OLED supply on.
+power_cfg = SENSORS["display"].get("power", {})
+if power_cfg.get("enabled", False):
+    oled_power = Pin(power_cfg["pin"], Pin.OUT, value=int(power_cfg.get("active_high", False)))
+    time.sleep_ms(power_cfg.get("startup_ms", 100))
+
 oled = SSD1306_I2C(WIDTH, HEIGHT, i2c, addr=display_cfg.get("addr", 0x3C))
 bme = BME680_I2C(i2c=i2c, address=bme_cfg.get("address", 0x77))
-led_onboard = Pin("LED", Pin.OUT)
 
 oled.fill(0)
 oled.text("Initializing...", 0, 0)
 oled.show()
 
-led_onboard.value(1)
-set_wlan(led_onboard)
+set_wlan(None)
 oled.text("Wifi OK", 0, 12)
 oled.show()
 
 ntptime.settime()
 oled.text("NTP OK", 0, 24)
 oled.show()
-led_onboard.value(0)
 
 while True:
     try:
@@ -63,7 +66,6 @@ while True:
         oled.text(f"Humi: {hum}", 0, 36)
         oled.text(f"Gas:  {gas}", 0, 48)
         oled.show()
-        led_onboard.value(1)
     except OSError:
         print("Failed to read sensor.")
 

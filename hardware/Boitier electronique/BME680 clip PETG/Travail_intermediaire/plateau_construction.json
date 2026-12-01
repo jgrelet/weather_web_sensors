@@ -1,0 +1,49 @@
+{
+  "commands": [
+    {
+      "command": "solid.move",
+      "params": {
+        "bodies": [
+          "BME680 clip PETG"
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": -90,
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "translate": [
+          0,
+          0,
+          11.3
+        ],
+        "name": "Orientation impression sur chant"
+      }
+    },
+    {
+      "command": "file.insert_mesh",
+      "params": {
+        "path": "C:/Users/jgrelet/Projects/Github/jgrelet/micropython/Pico2/weather_web_sensors/hardware/Boitier electronique/BME680 clip PETG/couvercle_source.stl"
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "bodies": [
+          "couvercle_source"
+        ],
+        "translate": [
+          32,
+          0,
+          0.400000095
+        ],
+        "name": "Couvercle a plat"
+      }
+    }
+  ]
+}

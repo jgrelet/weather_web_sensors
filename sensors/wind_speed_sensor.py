@@ -1,4 +1,4 @@
-from machine import Pin
+from machine import Pin, disable_irq, enable_irq
 import time
 
 
@@ -20,8 +20,12 @@ class WindSpeedSensor:
         if elapsed_ms <= 0:
             return {"wind_speed_kmh": 0.0, "wind_pulses": 0}
 
-        pulses = self._pulses
-        self._pulses = 0
+        irq_state = disable_irq()
+        try:
+            pulses = self._pulses
+            self._pulses = 0
+        finally:
+            enable_irq(irq_state)
         self._last_ms = now
 
         hz = pulses / (elapsed_ms / 1000)

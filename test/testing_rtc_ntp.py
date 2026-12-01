@@ -5,7 +5,6 @@ from machine import RTC
 import utime
 
 print("Wi-Fi SSID:", ssid)
-print("Wi-Fi password:", password)
 
 # Connect to Wi-Fi.
 wlan = network.WLAN(network.STA_IF)
@@ -25,7 +24,7 @@ ntptime.settime()
 rtc = RTC()
 
 # Check and print synced RTC datetime.
-print("Pico2-W IPv4:", wlan.ifconfig()[0])
+print("XIAO ESP32C3 IPv4:", wlan.ifconfig()[0])
 print("RTC synchronized with NTP:", rtc.datetime())
 
 # Print current RTC time every second.

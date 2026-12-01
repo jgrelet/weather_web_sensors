@@ -1,8 +1,9 @@
 # I2C Scanner MicroPython
 from machine import Pin, SoftI2C
 
-# You can choose any other combination of I2C pins
-i2c = SoftI2C(scl=Pin(3), sda=Pin(2))
+from config import SENSORS
+cfg = SENSORS["i2c"]
+i2c = SoftI2C(scl=Pin(cfg["scl_pin"]), sda=Pin(cfg["sda_pin"]), freq=cfg["freq"])
 
 print('I2C SCANNER')
 devices = i2c.scan()

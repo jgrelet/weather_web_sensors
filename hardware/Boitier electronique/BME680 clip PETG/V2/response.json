@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n    \"message\": \"{\\\"revision\\\": \\\"V2 - fils soudes\\\", \\\"cable_opening_useful_mm\\\": [10, 4], \\\"body_notch_open_height_mm\\\": 5.8, \\\"lid_window_closed\\\": true, \\\"notch_constrained\\\": true, \\\"parameters\\\": {\\\"barre_largeur\\\": \\\"14 mm\\\", \\\"barre_epaisseur\\\": \\\"5 mm\\\", \\\"jeu_largeur\\\": \\\"0.2 mm\\\", \\\"jeu_epaisseur\\\": \\\"0.1 mm\\\", \\\"bras_epaisseur\\\": \\\"1.2 mm\\\", \\\"crochet_saillie\\\": \\\"1.7 mm\\\", \\\"clip_hauteur\\\": \\\"16 mm\\\", \\\"pas_gouttes\\\": \\\"10 mm\\\", \\\"pion_diametre\\\": \\\"2.4 mm\\\", \\\"pion_hauteur\\\": \\\"3.6 mm\\\", \\\"rayon_racine\\\": \\\"0.8 mm\\\", \\\"clip_depart\\\": \\\"11.3 mm\\\", \\\"sortie_fils_largeur\\\": \\\"10 mm\\\", \\\"sortie_fils_hauteur\\\": \\\"4 mm\\\"}, \\\"pin_centres_mm\\\": [-1.7000000000000002, 8.299999999999999], \\\"edge_material_mm\\\": [1.799999999999999, 1.8000000000000018], \\\"fit_pairs\\\": [{\\\"a\\\": \\\"Boitier BME680 avec clip\\\", \\\"b\\\": \\\"Reference support Stevenson - NE PAS IMPRIMER\\\", \\\"overlap_mm3\\\": 0}, {\\\"a\\\": \\\"Boitier BME680 avec clip\\\", \\\"b\\\": \\\"Couvercle BME680 original\\\", \\\"overlap_mm3\\\": 0}], \\\"issues\\\": [], \\\"clip_volume_mm3\\\": 1687.2070782460407, \\\"case_volume_mm3\\\": 2368.6501630452094, \\\"case_single_solid\\\": true, \\\"profile_fully_constrained\\\": true, \\\"pins_fully_constrained\\\": true}\\n\",\n    \"success\": true\n}",
+          "type": "text"
+        }
+      ]
+    }
+  }
+]

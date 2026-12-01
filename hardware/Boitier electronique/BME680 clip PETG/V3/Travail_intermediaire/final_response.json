@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n    \"message\": \"{\\\"issues\\\": [], \\\"overlaps_mm3\\\": [0, 0], \\\"validated_clip_unchanged\\\": true, \\\"case_bodies\\\": 1, \\\"lid_bodies\\\": 1}\\n\",\n    \"success\": true\n}",
+          "type": "text"
+        }
+      ]
+    }
+  }
+]

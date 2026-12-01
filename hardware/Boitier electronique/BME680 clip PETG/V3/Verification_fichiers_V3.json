@@ -1,0 +1,56 @@
+{
+  "Boitier_BME680_V3.stl": {
+    "triangles": 2258,
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "volume_mm3": 2363.5334996110087,
+    "bounds_mm": [
+      [
+        -10.35,
+        10.35
+      ],
+      [
+        -15.8,
+        3.5
+      ],
+      [
+        0.0,
+        22.6
+      ]
+    ]
+  },
+  "Capot_verrouillable_V3.stl": {
+    "triangles": 156,
+    "bad_edges": 0,
+    "bad_orientation": 0,
+    "components": 1,
+    "volume_mm3": 367.768,
+    "bounds_mm": [
+      [
+        22.65,
+        41.95
+      ],
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ]
+  },
+  "BME680_V3_plateau.3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 2
+  },
+  "Capot_verrouillable_V3.3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 1
+  },
+  "BME680_V3_Fusion.f3d": {
+    "integrity": "OK",
+    "bytes": 1729247
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n    \"message\": \"{\\\"Boitier_BME680_V3.stl\\\": true, \\\"Capot_verrouillable_V3.stl\\\": true, \\\"BME680_V3_plateau.3mf\\\": true, \\\"Capot_verrouillable_V3.3mf\\\": true}\\n\",\n    \"success\": true\n}",
+          "type": "text"
+        }
+      ]
+    }
+  }
+]

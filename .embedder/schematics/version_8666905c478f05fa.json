@@ -1,0 +1,2068 @@
+{
+  "metadata": {
+    "name": "schematic_project_utv95dhc",
+    "source": {
+      "tool": "kicad",
+      "tool_version": "20260306"
+    },
+    "format": "v4.1"
+  },
+  "components": [
+    {
+      "refdes": "U1",
+      "value": "Raspberry Pi Pico 2 W",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "RaspberryPi_Pico_W",
+      "library": "MCU_Module",
+      "datasheet_url": "https://datasheets.raspberrypi.com/picow/pico-2-w-datasheet.pdf",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "GPIO0",
+          "net": "HC12_RXD",
+          "type": "bidirectional"
+        },
+        {
+          "number": "2",
+          "name": "GPIO1",
+          "net": "HC12_TXD",
+          "type": "bidirectional"
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "net": "GND",
+          "type": "power_out"
+        },
+        {
+          "number": "4",
+          "name": "GPIO2",
+          "net": "I2C1_SDA",
+          "type": "bidirectional"
+        },
+        {
+          "number": "5",
+          "name": "GPIO3",
+          "net": "I2C1_SCL",
+          "type": "bidirectional"
+        },
+        {
+          "number": "6",
+          "name": "GPIO4",
+          "net": "I2C0_SDA",
+          "type": "bidirectional"
+        },
+        {
+          "number": "7",
+          "name": "GPIO5",
+          "net": "I2C0_SCL",
+          "type": "bidirectional"
+        },
+        {
+          "number": "8",
+          "name": "GND",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "9",
+          "name": "GPIO6",
+          "type": "bidirectional"
+        },
+        {
+          "number": "10",
+          "name": "GPIO7",
+          "type": "bidirectional"
+        },
+        {
+          "number": "11",
+          "name": "GPIO8",
+          "type": "bidirectional"
+        },
+        {
+          "number": "12",
+          "name": "GPIO9",
+          "type": "bidirectional"
+        },
+        {
+          "number": "13",
+          "name": "GND",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "14",
+          "name": "GPIO10",
+          "type": "bidirectional"
+        },
+        {
+          "number": "15",
+          "name": "GPIO11",
+          "type": "bidirectional"
+        },
+        {
+          "number": "16",
+          "name": "GPIO12",
+          "type": "bidirectional"
+        },
+        {
+          "number": "17",
+          "name": "GPIO13",
+          "net": "DHT22_DATA",
+          "type": "bidirectional"
+        },
+        {
+          "number": "18",
+          "name": "GND",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "19",
+          "name": "GPIO14",
+          "net": "WIND_SPEED",
+          "type": "bidirectional"
+        },
+        {
+          "number": "20",
+          "name": "GPIO15",
+          "net": "RAIN_PULSE",
+          "type": "bidirectional"
+        },
+        {
+          "number": "21",
+          "name": "GPIO16",
+          "type": "bidirectional"
+        },
+        {
+          "number": "22",
+          "name": "GPIO17",
+          "type": "bidirectional"
+        },
+        {
+          "number": "23",
+          "name": "GND",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "24",
+          "name": "GPIO18",
+          "type": "bidirectional"
+        },
+        {
+          "number": "25",
+          "name": "GPIO19",
+          "type": "bidirectional"
+        },
+        {
+          "number": "26",
+          "name": "GPIO20",
+          "type": "bidirectional"
+        },
+        {
+          "number": "27",
+          "name": "GPIO21",
+          "type": "bidirectional"
+        },
+        {
+          "number": "28",
+          "name": "GND",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "29",
+          "name": "GPIO22",
+          "type": "bidirectional"
+        },
+        {
+          "number": "30",
+          "name": "RUN",
+          "net": "RESET_RUN",
+          "type": "passive"
+        },
+        {
+          "number": "31",
+          "name": "GPIO26_ADC0",
+          "net": "WIND_DIR_ADC",
+          "type": "bidirectional"
+        },
+        {
+          "number": "32",
+          "name": "GPIO27_ADC1",
+          "net": "PIR_SIGNAL",
+          "type": "bidirectional"
+        },
+        {
+          "number": "33",
+          "name": "AGND",
+          "net": "AGND",
+          "type": "power_out"
+        },
+        {
+          "number": "34",
+          "name": "GPIO28_ADC2",
+          "type": "bidirectional"
+        },
+        {
+          "number": "35",
+          "name": "ADC_VREF",
+          "type": "power_in"
+        },
+        {
+          "number": "36",
+          "name": "3V3",
+          "net": "+3V3",
+          "type": "power_out"
+        },
+        {
+          "number": "37",
+          "name": "3V3_EN",
+          "type": "passive"
+        },
+        {
+          "number": "38",
+          "name": "GND",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "39",
+          "name": "VSYS",
+          "net": "VSYS",
+          "type": "power_in"
+        },
+        {
+          "number": "40",
+          "name": "VBUS",
+          "type": "power_out"
+        }
+      ]
+    },
+    {
+      "refdes": "SW1",
+      "value": "RAZ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "SW_Push",
+      "library": "Switch",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "RESET_RUN",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J1",
+      "value": "HC-12",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x05",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "HC12_VCC",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "HC12_RXD",
+          "type": "passive"
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "net": "HC12_TXD",
+          "type": "passive"
+        },
+        {
+          "number": "5",
+          "name": "Pin_5",
+          "net": "HC12_SET",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J2",
+      "value": "AM312",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x03",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "PIR_SIGNAL",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J3",
+      "value": "DS3231",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x04",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "I2C1_SCL",
+          "type": "passive"
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "net": "I2C1_SDA",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J4",
+      "value": "OLED SSD1306",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x04",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "OLED_3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "I2C1_SCL",
+          "type": "passive"
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "net": "I2C1_SDA",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J5",
+      "value": "BME680",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x04",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "I2C1_SCL",
+          "type": "passive"
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "net": "I2C1_SDA",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J6",
+      "value": "AHT20 / BMP280",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x04",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "I2C0_SCL",
+          "type": "passive"
+        },
+        {
+          "number": "4",
+          "name": "Pin_4",
+          "net": "I2C0_SDA",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J7",
+      "value": "DHT22",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x03",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "DHT22_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J8",
+      "value": "Anémomètre",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x02",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "WIND_SPEED_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J9",
+      "value": "Pluviomètre",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x02",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "RAIN_PULSE_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "J10",
+      "value": "Girouette",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Conn_01x03",
+      "library": "Connector_Generic",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "Pin_1",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "Pin_2",
+          "net": "WIND_DIR_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "Pin_3",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R4",
+      "value": "1 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "DHT22_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "DHT22_DATA",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "D1",
+      "value": "TVS 3,3 V",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "D_TVS",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "net": "DHT22_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R1",
+      "value": "10 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "DHT22_DATA",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R5",
+      "value": "1 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "WIND_SPEED_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "WIND_SPEED",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "D2",
+      "value": "TVS 3,3 V",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "D_TVS",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "net": "WIND_SPEED_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R2",
+      "value": "10 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "WIND_SPEED",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R6",
+      "value": "1 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "RAIN_PULSE_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "RAIN_PULSE",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "D3",
+      "value": "TVS 3,3 V",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "D_TVS",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "net": "RAIN_PULSE_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R3",
+      "value": "10 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "RAIN_PULSE",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R7",
+      "value": "1 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "WIND_DIR_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "WIND_DIR_ADC",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "D4",
+      "value": "TVS 3,3 V",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "D_TVS",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "A1",
+          "net": "WIND_DIR_EXT",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "A2",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "C3",
+      "value": "100 nF",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "C",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "WIND_DIR_ADC",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "AGND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "FB1",
+      "value": "Ferrite",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "FerriteBead",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "VSYS",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "HC12_VCC",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "C1",
+      "value": "100 nF",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "C",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "HC12_VCC",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "C2",
+      "value": "220 µF",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "C_Polarized",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "HC12_VCC",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R11",
+      "value": "10 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "HC12_SET",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "JP1",
+      "value": "Pont fermé",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "SolderJumper_2_Bridged",
+      "library": "Jumper",
+      "dnp": false,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "net": "OLED_3V3",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R9",
+      "value": "10 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": true,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "PIR_SIGNAL",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "OLED_GATE_N",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R10",
+      "value": "100 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": true,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "OLED_GATE_N",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "GND",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "Q1",
+      "value": "BSS138",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "Q_NMOS_GSD",
+      "library": "Transistor_FET",
+      "dnp": true,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "G",
+          "net": "OLED_GATE_N",
+          "type": "input"
+        },
+        {
+          "number": "2",
+          "name": "S",
+          "net": "GND",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "D",
+          "net": "OLED_GATE_P",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "Q2",
+      "value": "AO3401A",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "AO3401A",
+      "footprint": "SOT-23",
+      "library": "Transistor_FET",
+      "datasheet_url": "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf",
+      "dnp": true,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "G",
+          "net": "OLED_GATE_P",
+          "type": "input"
+        },
+        {
+          "number": "2",
+          "name": "S",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "3",
+          "name": "D",
+          "net": "OLED_3V3",
+          "type": "passive"
+        }
+      ]
+    },
+    {
+      "refdes": "R8",
+      "value": "100 kΩ",
+      "sheet": "station-meteo-pico2-refonte",
+      "symbol": "R",
+      "library": "Device",
+      "dnp": true,
+      "in_bom": true,
+      "pins": [
+        {
+          "number": "1",
+          "name": "",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "net": "OLED_GATE_P",
+          "type": "passive"
+        }
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "name": "HC12_RXD",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "1",
+          "pin_name": "GPIO0"
+        },
+        {
+          "component": "J1",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        }
+      ]
+    },
+    {
+      "name": "HC12_TXD",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "2",
+          "pin_name": "GPIO1"
+        },
+        {
+          "component": "J1",
+          "pin": "4",
+          "pin_name": "Pin_4"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "3",
+          "pin_name": "GND"
+        },
+        {
+          "component": "U1",
+          "pin": "8",
+          "pin_name": "GND"
+        },
+        {
+          "component": "U1",
+          "pin": "13",
+          "pin_name": "GND"
+        },
+        {
+          "component": "U1",
+          "pin": "18",
+          "pin_name": "GND"
+        },
+        {
+          "component": "U1",
+          "pin": "23",
+          "pin_name": "GND"
+        },
+        {
+          "component": "U1",
+          "pin": "28",
+          "pin_name": "GND"
+        },
+        {
+          "component": "U1",
+          "pin": "38",
+          "pin_name": "GND"
+        },
+        {
+          "component": "SW1",
+          "pin": "2",
+          "pin_name": "2"
+        },
+        {
+          "component": "J1",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J2",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        },
+        {
+          "component": "J3",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J4",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J5",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J6",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J7",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        },
+        {
+          "component": "J8",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J9",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "J10",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        },
+        {
+          "component": "D1",
+          "pin": "2",
+          "pin_name": "A2"
+        },
+        {
+          "component": "D2",
+          "pin": "2",
+          "pin_name": "A2"
+        },
+        {
+          "component": "D3",
+          "pin": "2",
+          "pin_name": "A2"
+        },
+        {
+          "component": "D4",
+          "pin": "2",
+          "pin_name": "A2"
+        },
+        {
+          "component": "C1",
+          "pin": "2"
+        },
+        {
+          "component": "C2",
+          "pin": "2"
+        },
+        {
+          "component": "R10",
+          "pin": "2"
+        },
+        {
+          "component": "Q1",
+          "pin": "2",
+          "pin_name": "S"
+        }
+      ]
+    },
+    {
+      "name": "I2C1_SDA",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "4",
+          "pin_name": "GPIO2"
+        },
+        {
+          "component": "J3",
+          "pin": "4",
+          "pin_name": "Pin_4"
+        },
+        {
+          "component": "J4",
+          "pin": "4",
+          "pin_name": "Pin_4"
+        },
+        {
+          "component": "J5",
+          "pin": "4",
+          "pin_name": "Pin_4"
+        }
+      ]
+    },
+    {
+      "name": "I2C1_SCL",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "5",
+          "pin_name": "GPIO3"
+        },
+        {
+          "component": "J3",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        },
+        {
+          "component": "J4",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        },
+        {
+          "component": "J5",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        }
+      ]
+    },
+    {
+      "name": "I2C0_SDA",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "6",
+          "pin_name": "GPIO4"
+        },
+        {
+          "component": "J6",
+          "pin": "4",
+          "pin_name": "Pin_4"
+        }
+      ]
+    },
+    {
+      "name": "I2C0_SCL",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "7",
+          "pin_name": "GPIO5"
+        },
+        {
+          "component": "J6",
+          "pin": "3",
+          "pin_name": "Pin_3"
+        }
+      ]
+    },
+    {
+      "name": "DHT22_DATA",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "17",
+          "pin_name": "GPIO13"
+        },
+        {
+          "component": "R4",
+          "pin": "2"
+        },
+        {
+          "component": "R1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "WIND_SPEED",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "19",
+          "pin_name": "GPIO14"
+        },
+        {
+          "component": "R5",
+          "pin": "2"
+        },
+        {
+          "component": "R2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "RAIN_PULSE",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "20",
+          "pin_name": "GPIO15"
+        },
+        {
+          "component": "R6",
+          "pin": "2"
+        },
+        {
+          "component": "R3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "RESET_RUN",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "30",
+          "pin_name": "RUN"
+        },
+        {
+          "component": "SW1",
+          "pin": "1",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "name": "WIND_DIR_ADC",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "31",
+          "pin_name": "GPIO26_ADC0"
+        },
+        {
+          "component": "R7",
+          "pin": "2"
+        },
+        {
+          "component": "C3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "PIR_SIGNAL",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "32",
+          "pin_name": "GPIO27_ADC1"
+        },
+        {
+          "component": "J2",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "R9",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "AGND",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "33",
+          "pin_name": "AGND"
+        },
+        {
+          "component": "C3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "+3V3",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "36",
+          "pin_name": "3V3"
+        },
+        {
+          "component": "J2",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "J3",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "J5",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "J6",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "J7",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "J10",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "R1",
+          "pin": "1"
+        },
+        {
+          "component": "R2",
+          "pin": "1"
+        },
+        {
+          "component": "R3",
+          "pin": "1"
+        },
+        {
+          "component": "R11",
+          "pin": "1"
+        },
+        {
+          "component": "JP1",
+          "pin": "1",
+          "pin_name": "A"
+        },
+        {
+          "component": "Q2",
+          "pin": "2",
+          "pin_name": "S"
+        },
+        {
+          "component": "R8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VSYS",
+      "connections": [
+        {
+          "component": "U1",
+          "pin": "39",
+          "pin_name": "VSYS"
+        },
+        {
+          "component": "FB1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HC12_VCC",
+      "connections": [
+        {
+          "component": "J1",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "FB1",
+          "pin": "2"
+        },
+        {
+          "component": "C1",
+          "pin": "1"
+        },
+        {
+          "component": "C2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HC12_SET",
+      "connections": [
+        {
+          "component": "J1",
+          "pin": "5",
+          "pin_name": "Pin_5"
+        },
+        {
+          "component": "R11",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "OLED_3V3",
+      "connections": [
+        {
+          "component": "J4",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "JP1",
+          "pin": "2",
+          "pin_name": "B"
+        },
+        {
+          "component": "Q2",
+          "pin": "3",
+          "pin_name": "D"
+        }
+      ]
+    },
+    {
+      "name": "DHT22_EXT",
+      "connections": [
+        {
+          "component": "J7",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "R4",
+          "pin": "1"
+        },
+        {
+          "component": "D1",
+          "pin": "1",
+          "pin_name": "A1"
+        }
+      ]
+    },
+    {
+      "name": "WIND_SPEED_EXT",
+      "connections": [
+        {
+          "component": "J8",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "R5",
+          "pin": "1"
+        },
+        {
+          "component": "D2",
+          "pin": "1",
+          "pin_name": "A1"
+        }
+      ]
+    },
+    {
+      "name": "RAIN_PULSE_EXT",
+      "connections": [
+        {
+          "component": "J9",
+          "pin": "1",
+          "pin_name": "Pin_1"
+        },
+        {
+          "component": "R6",
+          "pin": "1"
+        },
+        {
+          "component": "D3",
+          "pin": "1",
+          "pin_name": "A1"
+        }
+      ]
+    },
+    {
+      "name": "WIND_DIR_EXT",
+      "connections": [
+        {
+          "component": "J10",
+          "pin": "2",
+          "pin_name": "Pin_2"
+        },
+        {
+          "component": "R7",
+          "pin": "1"
+        },
+        {
+          "component": "D4",
+          "pin": "1",
+          "pin_name": "A1"
+        }
+      ]
+    },
+    {
+      "name": "OLED_GATE_N",
+      "connections": [
+        {
+          "component": "R9",
+          "pin": "2"
+        },
+        {
+          "component": "R10",
+          "pin": "1"
+        },
+        {
+          "component": "Q1",
+          "pin": "1",
+          "pin_name": "G"
+        }
+      ]
+    },
+    {
+      "name": "OLED_GATE_P",
+      "connections": [
+        {
+          "component": "Q1",
+          "pin": "3",
+          "pin_name": "D"
+        },
+        {
+          "component": "Q2",
+          "pin": "1",
+          "pin_name": "G"
+        },
+        {
+          "component": "R8",
+          "pin": "2"
+        }
+      ]
+    }
+  ],
+  "sheets": [
+    {
+      "name": "station-meteo-pico2-refonte",
+      "file": "station-meteo-pico2-refonte.kicad_sch"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "PICO 2 W",
+      "author": "",
+      "position": {
+        "x": 19.05,
+        "y": 19.05
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "U1"
+      ]
+    },
+    {
+      "id": "note-2",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "Redémarrage",
+      "author": "",
+      "position": {
+        "x": 19.05,
+        "y": 130.81
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "SW1",
+        "U1"
+      ]
+    },
+    {
+      "id": "note-3",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "USB du Pico : alimentation de référence pour le HC-12.",
+      "author": "",
+      "position": {
+        "x": 19.05,
+        "y": 152.4
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "SW1",
+        "U1"
+      ]
+    },
+    {
+      "id": "note-4",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "CAPTEURS ET AFFICHEUR",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 19.05
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "J4"
+      ]
+    },
+    {
+      "id": "note-5",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "I²C1",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 29.21
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": []
+    },
+    {
+      "id": "note-6",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "I²C0 et présence",
+      "author": "",
+      "position": {
+        "x": 241.3,
+        "y": 29.21
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "J4",
+        "J6"
+      ]
+    },
+    {
+      "id": "note-7",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "CAPTEURS EXTÉRIEURS",
+      "author": "",
+      "position": {
+        "x": 318.77,
+        "y": 19.05
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "J7",
+        "J6"
+      ]
+    },
+    {
+      "id": "note-8",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "Connecteurs JST-XH. Vérifier l’ordre des fils sur chaque module.",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 148.59
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "J5"
+      ]
+    },
+    {
+      "id": "note-9",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "PROTECTION DES CÂBLES EXTÉRIEURS",
+      "author": "",
+      "position": {
+        "x": 19.05,
+        "y": 167.64
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "SW1",
+        "R4",
+        "D1"
+      ]
+    },
+    {
+      "id": "note-10",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "TVS côté connecteur. R1 à R3 pour capteur à sortie drain ouvert ou contact sec.",
+      "author": "",
+      "position": {
+        "x": 19.05,
+        "y": 176.53
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [
+        "R1",
+        "R3"
+      ],
+      "mentions_nets": [],
+      "nearby_components": [
+        "R4",
+        "D1",
+        "R1",
+        "SW1"
+      ]
+    },
+    {
+      "id": "note-11",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "ALIMENTATION ET UART DU HC-12",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 167.64
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "FB1",
+        "C1"
+      ]
+    },
+    {
+      "id": "note-12",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "FB1, C1 et C2 au plus près de J1. Vérifier VSYS en émission et les niveaux UART sur le module.",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 218.44
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [
+        "FB1",
+        "C1",
+        "C2",
+        "J1"
+      ],
+      "mentions_nets": [
+        "VSYS"
+      ],
+      "nearby_components": [
+        "C1",
+        "C2",
+        "FB1",
+        "JP1"
+      ]
+    },
+    {
+      "id": "note-13",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "COMMANDE OPTIONNELLE DE L’OLED",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 233.68
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [],
+      "mentions_nets": [],
+      "nearby_components": [
+        "JP1",
+        "C1"
+      ]
+    },
+    {
+      "id": "note-14",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "Montage standard : JP1 fermé. Q1, Q2 et R8 à R10 non montés.",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 297.18
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [
+        "JP1",
+        "Q1",
+        "Q2",
+        "R8",
+        "R10"
+      ],
+      "mentions_nets": [],
+      "nearby_components": [
+        "R9",
+        "R10"
+      ]
+    },
+    {
+      "id": "note-15",
+      "sheet": "station-meteo-pico2-refonte",
+      "kind": "text",
+      "text": "Option : ouvrir JP1. Vérifier le retour d’alimentation par SDA/SCL et la charge de la sortie PIR.",
+      "author": "",
+      "position": {
+        "x": 157.48,
+        "y": 303.53
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "mentions_components": [
+        "JP1"
+      ],
+      "mentions_nets": [],
+      "nearby_components": [
+        "R10",
+        "R9"
+      ]
+    }
+  ],
+  "images": [],
+  "stats": {
+    "component_count": 34,
+    "net_count": 25,
+    "sheet_count": 1,
+    "note_count": 15,
+    "image_count": 0
+  }
+}

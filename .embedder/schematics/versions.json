@@ -1,0 +1,17 @@
+[
+  {
+    "sourcesHash": "8666905c478f05fa",
+    "commit": "unknown",
+    "branch": "unknown",
+    "createdAt": "2026-11-21T23:52:35.814Z",
+    "mcuDetected": "Raspberry Pi Pico 2 W",
+    "componentCount": 34,
+    "netCount": 25,
+    "fileCount": 1,
+    "files": [
+      "station-meteo-pico2-refonte.kicad_sch"
+    ],
+    "schematicId": "0909eb24-62b1-4d85-a593-7f51325062ea",
+    "tool": "kicad"
+  }
+]

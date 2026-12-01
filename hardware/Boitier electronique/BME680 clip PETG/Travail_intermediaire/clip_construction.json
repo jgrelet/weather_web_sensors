@@ -1,0 +1,279 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "barre_largeur",
+        "expression": "14 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "barre_epaisseur",
+        "expression": "5 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "jeu_largeur",
+        "expression": "0.4 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "jeu_epaisseur",
+        "expression": "0.3 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "bras_epaisseur",
+        "expression": "1.2 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "crochet_saillie",
+        "expression": "0.7 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "clip_hauteur",
+        "expression": "14 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "pas_gouttes",
+        "expression": "10 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "pion_diametre",
+        "expression": "2.4 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "pion_hauteur",
+        "expression": "0.6 mm"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": {
+          "origin": [
+            0,
+            11.3,
+            0
+          ],
+          "x_dir": [
+            1,
+            0,
+            0
+          ],
+          "y_dir": [
+            0,
+            0,
+            1
+          ]
+        },
+        "name": "Profil clip PETG"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-9 mm + 0*barre_largeur",
+            "-3.3 mm + 0*barre_largeur"
+          ],
+          [
+            "9 mm + 0*barre_largeur",
+            "-3.3 mm + 0*barre_largeur"
+          ],
+          [
+            "9 mm + 0*barre_largeur",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "((barre_largeur + jeu_largeur)/2 + bras_epaisseur)",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "((barre_largeur + jeu_largeur)/2 + bras_epaisseur)",
+            "((-9.3 mm - barre_epaisseur - jeu_epaisseur) - 1.4 mm)"
+          ],
+          [
+            "(barre_largeur + jeu_largeur)/2",
+            "((-9.3 mm - barre_epaisseur - jeu_epaisseur) - 1.4 mm)"
+          ],
+          [
+            "((barre_largeur + jeu_largeur)/2 - crochet_saillie)",
+            "((-9.3 mm - barre_epaisseur - jeu_epaisseur) - 0.4 mm)"
+          ],
+          [
+            "((barre_largeur + jeu_largeur)/2 - crochet_saillie)",
+            "(-9.3 mm - barre_epaisseur - jeu_epaisseur)"
+          ],
+          [
+            "(barre_largeur + jeu_largeur)/2",
+            "(-9.3 mm - barre_epaisseur - jeu_epaisseur)"
+          ],
+          [
+            "(barre_largeur + jeu_largeur)/2",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "5 mm + 0*barre_largeur",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "5 mm + 0*barre_largeur",
+            "-9.3 mm + 0*barre_largeur"
+          ],
+          [
+            "-5 mm + 0*barre_largeur",
+            "-9.3 mm + 0*barre_largeur"
+          ],
+          [
+            "-5 mm + 0*barre_largeur",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "-(barre_largeur + jeu_largeur)/2",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "-(barre_largeur + jeu_largeur)/2",
+            "(-9.3 mm - barre_epaisseur - jeu_epaisseur)"
+          ],
+          [
+            "(-(barre_largeur + jeu_largeur)/2 + crochet_saillie)",
+            "(-9.3 mm - barre_epaisseur - jeu_epaisseur)"
+          ],
+          [
+            "(-(barre_largeur + jeu_largeur)/2 + crochet_saillie)",
+            "((-9.3 mm - barre_epaisseur - jeu_epaisseur) - 0.4 mm)"
+          ],
+          [
+            "-(barre_largeur + jeu_largeur)/2",
+            "((-9.3 mm - barre_epaisseur - jeu_epaisseur) - 1.4 mm)"
+          ],
+          [
+            "-((barre_largeur + jeu_largeur)/2 + bras_epaisseur)",
+            "((-9.3 mm - barre_epaisseur - jeu_epaisseur) - 1.4 mm)"
+          ],
+          [
+            "-((barre_largeur + jeu_largeur)/2 + bras_epaisseur)",
+            "-5.1 mm + 0*barre_largeur"
+          ],
+          [
+            "-9 mm + 0*barre_largeur",
+            "-5.1 mm + 0*barre_largeur"
+          ]
+        ],
+        "closed": true,
+        "infer": false
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": "clip_hauteur",
+        "operation": "new",
+        "body_name": "Clip PETG",
+        "name": "Clip enveloppant"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Clip PETG",
+        "edges": [
+          [
+            7.2,
+            4.3,
+            -5.1
+          ],
+          [
+            -7.2,
+            4.3,
+            -5.1
+          ]
+        ],
+        "radius": 0.8,
+        "name": "Conges racines bras"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "pion_diametre",
+        "height": "pion_hauteur",
+        "base": [
+          0,
+          0,
+          -9.3
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "operation": "join",
+        "targets": [
+          "Clip PETG"
+        ],
+        "name": "Pion antig lissement 1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "pion_diametre",
+        "height": "pion_hauteur",
+        "base": [
+          0,
+          "pas_gouttes",
+          -9.3
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "operation": "join",
+        "targets": [
+          "Clip PETG"
+        ],
+        "name": "Pion antig lissement 2"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    }
+  ]
+}

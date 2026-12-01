@@ -24,6 +24,12 @@ if len(i2c1_devices) == 0:
 else:
     print(f"I2C{i2c1_cfg['id']} devices found:", len(i2c1_devices))
 
+# Standalone test: hold the configured OLED supply on.
+power_cfg = SENSORS["display"].get("power", {})
+if power_cfg.get("enabled", False):
+    oled_power = Pin(power_cfg["pin"], Pin.OUT, value=int(power_cfg.get("active_high", False)))
+    time.sleep_ms(power_cfg.get("startup_ms", 100))
+
 oled = SSD1306_I2C(WIDTH, HEIGHT, i2c1, addr=SENSORS["display"].get("addr", 0x3C))
 oled.fill(0)
 oled.text(f"Devices: {len(i2c1_devices)} I2C{i2c1_cfg['id']}", 0, 0)

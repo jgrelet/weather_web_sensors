@@ -1,0 +1,75 @@
+[
+  {
+    "bodies": [
+      "support_reference"
+    ],
+    "component": 11,
+    "component_name": "support_reference",
+    "created_bodies": [
+      "support_reference"
+    ],
+    "feature": 13,
+    "name": "support_reference",
+    "occurrence": 12,
+    "path": "C:/Users/jgrelet/Projects/Github/jgrelet/micropython/Pico2/weather_web_sensors/hardware/Boitier electronique/BME680 clip PETG/support_reference.stl",
+    "warnings": []
+  },
+  {
+    "bodies": [
+      "BME680 clip PETG",
+      "support_reference"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "support_reference"
+    ],
+    "feature": 14,
+    "ms": 522.242,
+    "name": "Support reference exact",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "BME680 clip PETG",
+      "support_reference"
+    ],
+    "changed_bodies": [
+      "support_reference"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 8.9169,
+    "name": "Position de clipsage",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "boolean_ms": 836.016,
+    "budget_exceeded": false,
+    "budget_s": 30.0,
+    "checked": 2,
+    "count": 0,
+    "interferences": [],
+    "ms": 1064.334,
+    "pairs_candidate": 1,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 1,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "BME680 clip PETG",
+        "b": "support_reference",
+        "boolean_ms": 836.016,
+        "ms": 836.036,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 1,
+    "truncated": false,
+    "unchecked": []
+  }
+]
