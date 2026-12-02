@@ -4,7 +4,7 @@ MicroPython weather station with a local web dashboard, wifi and/or HC-12 radio 
 and power monitoring. It measures temperature, humidity, atmospheric pressure,
 gas resistance, wind speed, wind direction and rainfall. An INA228 monitors the
 station's supply voltage, current, power and energy consumption.
-The data can be viewed through the companion project, [RPI-meteo](https://github.com/jgrelet/rpi3-meteo). 
+The data can be viewed through the companion project, [RPI-meteo](https://github.com/jgrelet/rpi-meteo). 
 The data acquisition rate can be adjusted remotely, and data calculations (mean, median, standard deviation) are available.
 
 ## Hardware
