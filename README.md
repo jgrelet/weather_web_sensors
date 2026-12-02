@@ -1,9 +1,11 @@
 # Weather Web Sensors - XIAO ESP32C3
 
-MicroPython weather station with a local web dashboard, HC-12 radio transmission
+MicroPython weather station with a local web dashboard, wifi and/or HC-12 radio transmission
 and power monitoring. It measures temperature, humidity, atmospheric pressure,
 gas resistance, wind speed, wind direction and rainfall. An INA228 monitors the
 station's supply voltage, current, power and energy consumption.
+The data can be viewed through the companion project, [RPI-meteo](https://github.com/jgrelet/rpi3-meteo). 
+The data acquisition rate can be adjusted remotely, and data calculations (mean, median, standard deviation) are available.
 
 ## Hardware
 
@@ -19,12 +21,20 @@ station's supply voltage, current, power and energy consumption.
 - [Visual Studio Code](https://code.visualstudio.com/) with [MicroPico](https://github.com/paulober/MicroPico), or mpremote
 - MicroPython firmware for ESP32C3 with USB console support independent of UART0
 
-## I2C and GPIO Mapping
+## Hardware overview
+
+### Front
+
+<img width="7680" height="4320" alt="image" src="https://github.com/user-attachments/assets/3aa1de66-1851-4aaa-a44d-64165d687443" />
+
+### Back
+
+<img width="7680" height="4320" alt="image" src="https://github.com/user-attachments/assets/96219d48-32c8-4e9f-8359-921f0dafd9eb" />
+
+### Diagram
 
 The `D` labels refer to the XIAO ESP32C3 board. The GPIO numbers are the values
 used in `config.py`; they differ from those of the XIAO ESP32S3.
-
-### Diagram
 
 ```text
 USB 5 V --- INA228 VIN+ [R015 shunt] VIN- --- station 5 V supply
