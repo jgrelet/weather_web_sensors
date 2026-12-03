@@ -1,6 +1,6 @@
 import time
 
-from machine import Pin
+from machine import ADC, Pin
 from ssd1306 import SSD1306_I2C
 from config import APP
 from app.timezone_utils import get_timezone_config, localtime_from_utc
@@ -34,9 +34,17 @@ class Display:
         self._presence_enabled = presence_cfg.get("enabled", False)
         self._hold_ms = max(1, int(presence_cfg.get("hold_seconds", 20))) * 1000
         self._presence_pin = None
+        self._presence_adc = None
         if self._presence_enabled:
-            pull = {"up": Pin.PULL_UP, "down": Pin.PULL_DOWN}.get(presence_cfg.get("pull"))
-            self._presence_pin = Pin(presence_cfg["pin"], Pin.IN, pull)
+            if presence_cfg.get("input_mode", "digital") == "adc":
+                self._presence_adc = ADC(Pin(presence_cfg["pin"]))
+                attenuation = {0: ADC.ATTN_0DB, 2.5: ADC.ATTN_2_5DB,
+                               6: ADC.ATTN_6DB, 11: ADC.ATTN_11DB}
+                self._presence_adc.atten(attenuation[presence_cfg.get("attenuation_db", 11)])
+                self._presence_threshold_uv = int(presence_cfg.get("threshold_volts", 2.4) * 1000000)
+            else:
+                pull = {"up": Pin.PULL_UP, "down": Pin.PULL_DOWN}.get(presence_cfg.get("pull"))
+                self._presence_pin = Pin(presence_cfg["pin"], Pin.IN, pull)
         self._extend_visibility()
 
     def _extend_visibility(self):
@@ -84,6 +92,8 @@ class Display:
         self._last_attempt = None
 
     def _read_presence(self):
+        if self._presence_adc is not None:
+            return int(self._presence_adc.read_uv() >= self._presence_threshold_uv)
         return self._presence_pin.value() if self._presence_pin is not None else 0
 
     def poll(self):

@@ -1,0 +1,7 @@
+# Local KiCad editor state and verification intermediates
+*.kicad_prl
+~*.lck
+*.bak
+*-backups/
+.mcp-backups/
+verification.net

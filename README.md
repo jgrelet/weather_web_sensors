@@ -14,7 +14,7 @@ The data acquisition rate can be adjusted remotely, and data calculations (mean,
 - SSD1306 128x64 I2C OLED display
 - Wind-speed sensor, wind vane and rain gauge
 - [HC-12](https://www.datasheethub.com/hc12-si4463-433mhz-wireless-rf-serial-port-module/) serial radio module
-- AM312 PIR presence sensor and P-channel MOSFET for OLED supply control
+- AM312 PIR presence sensor for software OLED on/off control (no MOSFET)
 - [DS3231](https://www.analog.com/media/en/technical-documentation/data-sheets/ds3231.pdf) battery-backed RTC module
 - [INA228](https://www.ti.com/lit/ds/symlink/ina228.pdf) I2C power monitor with a 0.015-ohm shunt (`R015`)
 - USB 5 V supply, wiring and local supply decoupling
@@ -33,6 +33,12 @@ The data acquisition rate can be adjusted remotely, and data calculations (mean,
 
 ### Diagram
 
+The perfboard prototype wiring is documented in
+[the KiCad schematic](hardware/esp32-c3/weather-web-sensors-esp32-c3.kicad_sch)
+and [its SVG preview](hardware/esp32-c3/weather-web-sensors-esp32-c3.svg).
+See [the connector and assembly guide](hardware/esp32-c3/README.md) for pin numbering,
+module connections and the external reset connection.
+
 The `D` labels refer to the XIAO ESP32C3 board. The GPIO numbers are the values
 used in `config.py`; they differ from those of the XIAO ESP32S3.
 
@@ -45,10 +51,10 @@ XIAO D5 / GPIO7 --- SCL: BME680, DS3231, SSD1306, INA228
 XIAO D6 / GPIO21 -------------------------- HC-12 RXD
 XIAO D7 / GPIO20 -------------------------- HC-12 TXD
 XIAO D1 / GPIO3 --------------------------- wind vane analog output
-XIAO D2 / GPIO4 --------------------------- wind-speed contact
+XIAO D10 / GPIO10 ------------------------- wind-speed contact
 XIAO D3 / GPIO5 --------------------------- rain-gauge contact
-XIAO D10 / GPIO10 ------------------------- AM312 OUT
-XIAO D0 / GPIO2 --------------------------- OLED MOSFET gate circuit
+XIAO D2 / GPIO4 / ADC1 --------------------- AM312 OUT
+XIAO 3V3 --------------------------------- SSD1306 VCC (always supplied)
 ```
 
 ### I2C0 Bus
@@ -69,14 +75,15 @@ board specifications allow it.
 | Function | XIAO pin | GPIO | Connection |
 |---|---|---|---|
 | Wind direction | D1 | 3 | Analog output, limited to 3.3 V |
-| Wind speed | D2 | 4 | Contact to GND, internal pull-up enabled |
+| Wind speed | D10 | 10 | Contact to GND, internal pull-up enabled |
 | Rain gauge | D3 | 5 | Contact to GND, internal pull-up enabled |
-| Presence | D10 | 10 | AM312 OUT, digital input |
-| OLED power | D0 | 2 | Active-low P-channel MOSFET gate circuit |
+| Presence | D2 | 4 | AM312 OUT, ADC1 input, 2.4 V threshold |
 
 Connect AM312 VCC to 3.3 V and GND to common ground, checking the markings on
-its actual board. D8/GPIO8 and D9/GPIO9 remain unused. GPIO2 is a boot-strapping
-pin: the OLED gate circuit must hold it high during reset.
+its actual board. D0/GPIO2, D8/GPIO8 and D9/GPIO9 remain unused; these are
+boot-strapping pins. GPIO10 has no ADC, so the PIR uses GPIO4 and the wind-speed
+contact uses GPIO10. Wind/rain connectors and external-input conditioning remain
+provisional until the sensor models are selected.
 
 ### UART0 / HC-12 radio
 
@@ -397,31 +404,30 @@ expires. The status response retains the `pico_time` field for the receiver.
 
 ### Presence-controlled OLED display
 
-The AM312 remains powered while a P-channel MOSFET switches the OLED supply:
+Both the AM312 and OLED remain supplied from 3.3 V. No supply-switching MOSFET
+is fitted. The AM312 signal is sampled on D2/GPIO4 (ADC1), and the SSD1306 is
+blanked or enabled through its I2C controller commands:
 
 ```text
-3V3 -------- MOSFET source
-             MOSFET drain -------- OLED VCC
-GPIO2 -- 330 ohm -- gate
-3V3 ---- 47 kohm -- gate
-GND ------------------------------ OLED GND
+3V3 ---------------- OLED VCC, AM312 VCC
+GND ---------------- OLED GND, AM312 GND
+GPIO4 / ADC1 ------- AM312 OUT
+GPIO6 / GPIO7 ------ OLED SDA / SCL (shared I2C bus)
 ```
 
-Use a MOSFET specified for conduction at VGS = -2.5 V or a smaller magnitude, and
-check its actual source/drain/gate pinout. The external gate pull-up keeps the
-OLED off during reset and GPIO2 high for boot. Check cold startup with the circuit
-connected. Prevent SDA/SCL from back-powering the unpowered OLED; use suitable I2C
-isolation if the display board requires it. Other devices on the shared bus must
-remain accessible while the OLED supply is off.
+The presence input uses 11 dB attenuation and calibrated `ADC.read_uv()` with a
+configurable 2.4 V threshold. This preserves the ADC-based presence strategy used
+on the Pico prototype; verify the HIGH/LOW readings on the ESP32C3 prototype.
+The ADC attenuation does not make the GPIO tolerant of 5 V.
 
 Settings are under `SENSORS["display"]`. Presence extends visibility by 20 seconds.
-The display controller is reinitialized after a supply cycle and shows the latest
-cached reading. Weather acquisition and radio output continue while the display
-is off. Radio-related presence suppression is rearmed after AM312 OUT returns low.
+The display resumes with the latest cached reading. Weather acquisition and radio
+output continue while the display is off. Radio-related presence suppression is
+rearmed after AM312 OUT returns low.
 `boot_message_seconds` sets the duration of startup screens.
 
-With `power.enabled = False`, supply the OLED continuously; the application then
-uses the controller's software power commands instead of the FET.
+`power.enabled` is `False` for this prototype. Software display-off reduces OLED
+consumption but does not disconnect the module from its supply.
 
 ### INA228 supply measurement
 

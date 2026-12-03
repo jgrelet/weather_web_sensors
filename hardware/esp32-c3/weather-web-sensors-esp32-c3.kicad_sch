@@ -1,0 +1,4420 @@
+(kicad_sch
+  (version 20260101)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "5d803962-81a0-4ace-8be3-bac71c4408ea")
+  (paper "A3")
+  (title_block
+    (title "Weather Web Sensors - XIAO ESP32C3")
+    (date "2026-12-03")
+    (rev "1.0")
+    (comment 1 "Prototype sur plaque pastillee - modules externes")
+  )
+  (lib_symbols
+    (symbol "WeatherModules:XIAO_ESP32C3"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U"
+        (at 2.54 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "XIAO_ESP32C3"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Seeed XIAO ESP32C3 module; EN_PAD is a separate solder connection, not a header pin"
+        (at 0 -10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "XIAO_ESP32C3_0_1"
+        (rectangle
+          (start -22.86 22.86)
+          (end 22.86 -25.4)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "XIAO_ESP32C3_1_1"
+        (pin bidirectional line
+          (at -25.4 17.78 0)
+          (length 2.54)
+          (name "D0_GPIO2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 12.7 0)
+          (length 2.54)
+          (name "D1_GPIO3_ADC1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 7.62 0)
+          (length 2.54)
+          (name "D2_GPIO4_ADC1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 2.54 0)
+          (length 2.54)
+          (name "D3_GPIO5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 -2.54 0)
+          (length 2.54)
+          (name "D4_GPIO6_SDA"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 -7.62 0)
+          (length 2.54)
+          (name "D5_GPIO7_SCL"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin output line
+          (at -25.4 -12.7 0)
+          (length 2.54)
+          (name "D6_GPIO21_TX"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at 25.4 -12.7 180)
+          (length 2.54)
+          (name "D7_GPIO20_RX"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -7.62 180)
+          (length 2.54)
+          (name "D8_GPIO8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -2.54 180)
+          (length 2.54)
+          (name "D9_GPIO9_BOOT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at 25.4 2.54 180)
+          (length 2.54)
+          (name "D10_GPIO10"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_out line
+          (at 25.4 7.62 180)
+          (length 2.54)
+          (name "3V3_OUT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 25.4 12.7 180)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 25.4 17.78 180)
+          (length 2.54)
+          (name "5V"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at 25.4 -20.32 180)
+          (length 2.54)
+          (name "EN_RESET_PAD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "EN_PAD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Conn_01x02"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "WeatherModules:INA228_R015_MODULE"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U"
+        (at 2.54 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "INA228_R015_MODULE"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "INA228 breakout with onboard 0.015 ohm shunt; terminal names are markings, not connector order"
+        (at 0 -10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "INA228_R015_MODULE_0_1"
+        (rectangle
+          (start -17.78 15.24)
+          (end 17.78 -15.24)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "INA228_R015_MODULE_1_1"
+        (pin open_collector line
+          (at 20.32 -10.16 180)
+          (length 2.54)
+          (name "ALRT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "ALRT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 20.32 5.08 180)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at 20.32 -5.08 180)
+          (length 2.54)
+          (name "SCL"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "SCL"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 20.32 0 180)
+          (length 2.54)
+          (name "SDA"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "SDA"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -20.32 0 0)
+          (length 2.54)
+          (name "VBUS_SENSE"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at -20.32 -10.16 0)
+          (length 2.54)
+          (name "VIN_LOGIC_3V3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "VIN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -20.32 10.16 0)
+          (length 2.54)
+          (name "VIN+_SHUNT_IN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "VIN+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 20.32 10.16 180)
+          (length 2.54)
+          (name "VIN-_SHUNT_OUT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "VIN-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "power:PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector_Generic:Conn_01x04"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Conn_01x04"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Conn_01x04_1_1"
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -6.35)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -4.953)
+          (end 0 -5.207)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -5.08 0)
+          (length 3.81)
+          (name "Pin_4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector_Generic:Conn_01x03"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Conn_01x03"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Conn_01x03_1_1"
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector_Generic:Conn_01x05"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Conn_01x05"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Conn_01x05_1_1"
+        (rectangle
+          (start -1.27 6.35)
+          (end 1.27 -6.35)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (rectangle
+          (start -1.27 5.207)
+          (end 0 4.953)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -4.953)
+          (end 0 -5.207)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 5.08 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -5.08 0)
+          (length 3.81)
+          (name "Pin_5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.254)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (text "CONTROLEUR"
+    (at 45 28 0)
+    (effects
+      (font
+        (size 2 2)
+      )
+      (justify left)
+    )
+    (uuid "b3dff5ab-9c96-4617-9948-7a2fec5f3dbb")
+  )
+  (symbol
+    (lib_id "WeatherModules:XIAO_ESP32C3")
+    (at 93.98 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cc8bd8b5-3d00-4d09-be30-cf0c0cc80ac5")
+    (property "Reference" "U1"
+      (at 93.98 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "XIAO ESP32C3"
+      (at 93.98 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 93.98 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "c0a43226-e65d-48e2-8ea4-c1ef9cd84d93")
+    )
+    (pin "2"
+      (uuid "56965cd0-2073-44cf-88eb-1fd76c7b1ba1")
+    )
+    (pin "3"
+      (uuid "d4f6c396-8dec-41b7-b3b2-b923c786cde6")
+    )
+    (pin "4"
+      (uuid "70be3e2e-5c24-4baf-95e8-f2c0d22238c7")
+    )
+    (pin "5"
+      (uuid "01989108-d0ff-480b-9c07-ca2ed645c54d")
+    )
+    (pin "6"
+      (uuid "119a1690-a210-4c32-b712-dc356266a18c")
+    )
+    (pin "7"
+      (uuid "4674d166-b27f-4854-bb1e-c9a667a34d7a")
+    )
+    (pin "8"
+      (uuid "fd1efd6c-1804-4a8d-b05b-35a46acc78ef")
+    )
+    (pin "9"
+      (uuid "2fba9fea-cbf5-4db9-b595-6fe2a1be47bc")
+    )
+    (pin "10"
+      (uuid "2bea3a90-519e-4069-904b-451c8a0f1f48")
+    )
+    (pin "11"
+      (uuid "a8a9d236-7f99-4c71-8ae0-c4e5f3e78efe")
+    )
+    (pin "12"
+      (uuid "72dfc1ba-bdcf-4d39-83aa-3314d9794847")
+    )
+    (pin "13"
+      (uuid "98ebd5a5-4a21-4e4d-93f1-8efaac07adb3")
+    )
+    (pin "14"
+      (uuid "265a7ebc-49de-4c0d-a756-548e8485721d")
+    )
+    (pin "EN_PAD"
+      (uuid "2e92761e-4997-4074-a7a9-520bf28a9d5f")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "U1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (no_connect
+    (at 68.58 58.42)
+    (uuid "8338dd55-792a-44f1-b223-d0c57108ca25")
+  )
+  (wire
+    (pts
+      (xy 68.58 63.5)
+      (xy 60.96 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b68c1aac-22f8-42cc-a362-90677a5f1948")
+  )
+  (label "WIND_DIR_ADC"
+    (at 60.96 63.5 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "76043bfc-f5cb-459c-9d31-b06342990b95")
+  )
+  (wire
+    (pts
+      (xy 68.58 68.58)
+      (xy 60.96 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c038d193-efe9-4a74-ae88-984b8e8bdbe7")
+  )
+  (label "PIR_ADC"
+    (at 60.96 68.58 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "16647e22-dfb9-4309-b6fc-0792cd7a207b")
+  )
+  (wire
+    (pts
+      (xy 68.58 73.66)
+      (xy 60.96 73.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "fbca8375-7e9c-4eb5-b0e1-7b001cae17bf")
+  )
+  (label "RAIN_CONTACT"
+    (at 60.96 73.66 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "7f0603f3-916c-4001-ad63-3c86745cd0fb")
+  )
+  (wire
+    (pts
+      (xy 68.58 78.74)
+      (xy 60.96 78.74)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1e2bd446-c7bc-467d-a297-7ffca5ee94fb")
+  )
+  (label "I2C_SDA"
+    (at 60.96 78.74 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "91d09c39-ac8e-4174-9b66-7e2b9f640647")
+  )
+  (wire
+    (pts
+      (xy 68.58 83.82)
+      (xy 60.96 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d511efed-3b4e-48a9-94ef-9e8054c7417a")
+  )
+  (label "I2C_SCL"
+    (at 60.96 83.82 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "a58ff908-0ad5-4424-828c-60760ccdfcf5")
+  )
+  (wire
+    (pts
+      (xy 68.58 88.9)
+      (xy 60.96 88.9)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7aa36877-fca8-4d9c-8652-e7dfd8a7a418")
+  )
+  (label "HC12_RXD"
+    (at 60.96 88.9 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "8ee6938e-86fa-4381-8f8e-f72444d10f65")
+  )
+  (wire
+    (pts
+      (xy 119.38 88.9)
+      (xy 127.0 88.9)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4ae8a09f-4083-4e99-bd38-d41dc7ddc9ce")
+  )
+  (label "HC12_TXD"
+    (at 127.0 88.9 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "7cb3ca5d-2161-48bb-82b5-2cbd977194f9")
+  )
+  (no_connect
+    (at 119.38 83.82)
+    (uuid "7bd17663-2a19-4636-a948-3f6284d0c612")
+  )
+  (no_connect
+    (at 119.38 78.74)
+    (uuid "6cf4cb01-39be-4e93-a7a7-a50a975880b9")
+  )
+  (wire
+    (pts
+      (xy 119.38 73.66)
+      (xy 127.0 73.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "986ba5a1-c623-434d-a682-581000037517")
+  )
+  (label "WIND_SPEED_CONTACT"
+    (at 127.0 73.66 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "223cdfc7-a432-4c16-b8a2-508ce42a25ed")
+  )
+  (wire
+    (pts
+      (xy 119.38 68.58)
+      (xy 127.0 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bc5196dd-6f4a-4055-835e-fd9d6a1a779e")
+  )
+  (label "+3V3"
+    (at 127.0 68.58 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "67652ac4-c650-4813-b5e2-cebc0662f482")
+  )
+  (wire
+    (pts
+      (xy 119.38 63.5)
+      (xy 127.0 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d912bd16-5bc4-42ac-9700-8802abe51a9c")
+  )
+  (label "GND"
+    (at 127.0 63.5 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "99d41b4c-3510-4271-848f-009c90dc97c5")
+  )
+  (wire
+    (pts
+      (xy 119.38 58.42)
+      (xy 127.0 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "694ead1a-d68d-4b3c-ae1e-a5cd7e7df0f9")
+  )
+  (label "+5V_STATION"
+    (at 127.0 58.42 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "74a12b52-ce24-4ba1-a8cd-86c54341dfcd")
+  )
+  (wire
+    (pts
+      (xy 119.38 96.52)
+      (xy 127.0 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ea862efd-2b97-41a2-96e9-049f36fc2391")
+  )
+  (label "XIAO_EN"
+    (at 127.0 96.52 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "9b294c2b-75de-4e6e-9427-3ab6f2148ab9")
+  )
+  (text "EN_PAD : fil soude au point EN / bouton RESET.\nCe n'est PAS une broche des barrettes laterales.\nD0, D8, D9 libres (broches de demarrage)."
+    (at 35 115 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+      )
+      (justify left)
+    )
+    (uuid "314e8b92-7512-4bbe-a3a7-72cb7331e508")
+  )
+  (text "ALIMENTATION 5 V ET MESURE"
+    (at 35 140 0)
+    (effects
+      (font
+        (size 2 2)
+      )
+      (justify left)
+    )
+    (uuid "9c33f0b3-d3da-49e0-a53d-bfe7ba58c3f8")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 43.18 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e1ed734d-1ef8-4e00-be3d-9fbcb21e12d6")
+    (property "Reference" "J1"
+      (at 43.18 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Alim Raspberry 5V"
+      (at 43.18 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 43.18 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "c986b9be-cc07-48ef-b9d3-8f1ce85b0df9")
+    )
+    (pin "2"
+      (uuid "febe90cc-3118-47bb-b6f7-c65b402f87b3")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 38.1 165.1)
+      (xy 30.48 165.1)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "278bb9df-78d5-48ff-887f-53cad8a7e507")
+  )
+  (label "+5V_IN"
+    (at 30.48 165.1 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "74f0c360-de55-4ef0-8660-3d430b19decd")
+  )
+  (wire
+    (pts
+      (xy 38.1 167.64)
+      (xy 30.48 167.64)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ee7d9544-b4cb-4f3e-a365-ea4e86bf3c6f")
+  )
+  (label "GND"
+    (at 30.48 167.64 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "ddc1dfef-9785-4796-bdad-21c49d69f758")
+  )
+  (symbol
+    (lib_id "WeatherModules:INA228_R015_MODULE")
+    (at 106.68 172.72 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "65b01f91-a44a-4f34-a762-7b76db990a86")
+    (property "Reference" "U2"
+      (at 106.68 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "INA228 module R015"
+      (at 106.68 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 106.68 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "ALRT"
+      (uuid "f20429b5-6485-47ae-8c94-85b3b3867fe0")
+    )
+    (pin "GND"
+      (uuid "512ea082-a801-4c10-adf1-cd05d5e98fab")
+    )
+    (pin "SCL"
+      (uuid "c0790b29-81fe-426d-b5b7-25a14c2587ab")
+    )
+    (pin "SDA"
+      (uuid "5e576b23-8795-46fd-998d-c286bcd729b0")
+    )
+    (pin "VBUS"
+      (uuid "85731ecc-f05e-4c4c-8cec-8f017f54edaa")
+    )
+    (pin "VIN"
+      (uuid "6b67c623-2aab-4e5b-822b-60380453b190")
+    )
+    (pin "VIN+"
+      (uuid "6a80da55-f0df-435f-a2de-001f872dc23d")
+    )
+    (pin "VIN-"
+      (uuid "66080cf3-9666-412f-a28a-379dd9cf939a")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "U2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (no_connect
+    (at 127.0 182.88)
+    (uuid "42471947-dd47-4be0-926e-0eb4b97cc75b")
+  )
+  (wire
+    (pts
+      (xy 127.0 167.64)
+      (xy 134.62 167.64)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d81da861-852a-42b0-9aee-46c068d5e603")
+  )
+  (label "GND"
+    (at 134.62 167.64 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "cc29bd04-b12b-4f5b-b156-414d7e430295")
+  )
+  (wire
+    (pts
+      (xy 127.0 177.8)
+      (xy 134.62 177.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bf2f31c5-db42-434b-a3a6-2d4704720696")
+  )
+  (label "I2C_SCL"
+    (at 134.62 177.8 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "a7a24a46-212f-4c63-a4c4-e80b9fab2952")
+  )
+  (wire
+    (pts
+      (xy 127.0 172.72)
+      (xy 134.62 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3c7c129b-88f3-4ce9-9334-1d15eed96685")
+  )
+  (label "I2C_SDA"
+    (at 134.62 172.72 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "e8b4a4c7-dd85-4fd2-b9c5-bf1055134a8d")
+  )
+  (wire
+    (pts
+      (xy 86.36 172.72)
+      (xy 78.74 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1008e251-c39c-4924-889c-868ff44c76b5")
+  )
+  (label "+5V_IN"
+    (at 78.74 172.72 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "c00c3594-b653-4bda-9a04-27e4a7f2ff9e")
+  )
+  (wire
+    (pts
+      (xy 86.36 182.88)
+      (xy 78.74 182.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "87eca541-b24d-40a8-ad0b-dbdf36455b38")
+  )
+  (label "+3V3"
+    (at 78.74 182.88 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "a31fa0fc-5534-4122-b9aa-61cb47a7afa3")
+  )
+  (wire
+    (pts
+      (xy 86.36 162.56)
+      (xy 78.74 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7b17f284-6f40-4ea6-8794-3a536c8cee73")
+  )
+  (label "+5V_IN"
+    (at 78.74 162.56 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "3f20ff56-bde6-4d6e-825a-6838dc06120e")
+  )
+  (wire
+    (pts
+      (xy 127.0 162.56)
+      (xy 134.62 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ea87d37e-f1a5-4f91-a390-66e0d84c49bb")
+  )
+  (label "+5V_STATION"
+    (at 134.62 162.56 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "c73854cf-5b3c-4d4c-b788-849f5f49f338")
+  )
+  (text "Shunt 0,015 ohm DEJA sur le module entre VIN+ et VIN-.\nVBUS relie a VIN+ (mesure avant shunt).\nVIN = alimentation logique 3,3 V, distincte de VIN+/VIN-.\nBornes nommees d'apres la serigraphie : verifier le module.\nToutes les charges sur +5V_STATION, aucune sur +5V_IN.\nUSB du XIAO : pas de second chemin +5 V pendant la mesure."
+    (at 30 205 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+      )
+      (justify left)
+    )
+    (uuid "4750ec0a-ae4b-4198-b9db-9c2c467b9672")
+  )
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 45.72 238.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f3469de7-ce7b-4044-bf72-1f7ab0ad3547")
+    (property "Reference" "#FLG01"
+      (at 45.72 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 45.72 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 45.72 238.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "d60ffb3d-2717-499d-940a-43d8091ce634")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "#FLG01")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 45.72 238.76)
+      (xy 45.72 246.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6b282fd1-d841-441c-9813-b06c30cd12e6")
+  )
+  (label "+5V_STATION"
+    (at 45.72 246.38 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "2b663824-f0e1-436e-9440-418542d284f8")
+  )
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 99.06 238.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6742a4df-d7d0-4507-ba96-b5cac063582f")
+    (property "Reference" "#FLG02"
+      (at 99.06 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 99.06 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 99.06 238.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "05fe0647-969e-4131-92d6-169922741821")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "#FLG02")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 99.06 238.76)
+      (xy 99.06 246.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "96b2d388-9e10-4e41-bace-c047f6cbc77d")
+  )
+  (label "GND"
+    (at 99.06 246.38 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "c3875ff8-90b5-4c0f-9e94-cb2accf9d94f")
+  )
+  (text "BUS I2C 3,3 V - JST-XH 4 POINTS"
+    (at 190 28 0)
+    (effects
+      (font
+        (size 2 2)
+      )
+      (justify left)
+    )
+    (uuid "b300f99c-0774-4b9d-8f72-112f8078f47d")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x04")
+    (at 223.52 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "36ba5b91-9a73-4d0c-ac19-562eb6c7a916")
+    (property "Reference" "J2"
+      (at 223.52 38.099999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "BME680 0x77"
+      (at 223.52 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+      (at 223.52 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "05580db6-a627-47c6-8286-51ddd0c20e41")
+    )
+    (pin "2"
+      (uuid "811d7143-c770-4371-bf7e-b2341f37b0c1")
+    )
+    (pin "3"
+      (uuid "aefa7cbd-c1fc-4d41-af99-22420a85329b")
+    )
+    (pin "4"
+      (uuid "62547a6a-262e-4eb0-a84e-dac123250069")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 218.44 45.72)
+      (xy 210.82 45.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "100490a4-2812-4da1-aa6f-51b0883b0230")
+  )
+  (label "GND"
+    (at 210.82 45.72 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "ccb88d66-ca99-48e9-a981-2a9ebe0e40fd")
+  )
+  (wire
+    (pts
+      (xy 218.44 48.26)
+      (xy 210.82 48.26)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cd64fdd9-fcba-41f3-88c1-b0146309894d")
+  )
+  (label "+3V3"
+    (at 210.82 48.26 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "c9c5e140-26bc-4712-b4fd-fa488475a549")
+  )
+  (wire
+    (pts
+      (xy 218.44 50.8)
+      (xy 210.82 50.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "56f354eb-6cda-42f3-aefd-407daac39204")
+  )
+  (label "I2C_SDA"
+    (at 210.82 50.8 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "03653d3e-c6f3-4c01-a447-511c74ac0961")
+  )
+  (wire
+    (pts
+      (xy 218.44 53.34)
+      (xy 210.82 53.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f971e741-040c-4f74-8a43-601b2e9bd42a")
+  )
+  (label "I2C_SCL"
+    (at 210.82 53.34 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "7b75a2dd-c2be-4fb9-8ebc-4ac22ba94e32")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x04")
+    (at 302.26 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d618037e-7081-4dfc-bda3-bdd9f487d377")
+    (property "Reference" "J3"
+      (at 302.26 38.099999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "SSD1306 0x3C"
+      (at 302.26 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+      (at 302.26 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "b9499047-aa5c-4e42-b1df-791d7dc77914")
+    )
+    (pin "2"
+      (uuid "5bded0ff-3f0a-494e-a2be-c193b2b3200e")
+    )
+    (pin "3"
+      (uuid "b01b6abc-112c-4384-a059-4cadf979d50c")
+    )
+    (pin "4"
+      (uuid "783f6d59-ba50-4f39-b655-25fca7b9b973")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 297.18 45.72)
+      (xy 289.56 45.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d541118a-6593-4792-9d7b-35db33f3718d")
+  )
+  (label "GND"
+    (at 289.56 45.72 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "25dc6d27-0488-4d08-ac64-f5d13b43c776")
+  )
+  (wire
+    (pts
+      (xy 297.18 48.26)
+      (xy 289.56 48.26)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b00f19ba-3039-4ffd-87f8-883f897a0fdb")
+  )
+  (label "+3V3"
+    (at 289.56 48.26 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "f0121e18-410a-4b25-90e7-0ec6ede1d2e9")
+  )
+  (wire
+    (pts
+      (xy 297.18 50.8)
+      (xy 289.56 50.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "faf0bb53-1940-4a21-96e7-3c88ef7760a0")
+  )
+  (label "I2C_SDA"
+    (at 289.56 50.8 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "9e054448-945b-4744-86af-0a40d4a017f6")
+  )
+  (wire
+    (pts
+      (xy 297.18 53.34)
+      (xy 289.56 53.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4aa4c6f7-5ae3-4238-a22f-979194619b6f")
+  )
+  (label "I2C_SCL"
+    (at 289.56 53.34 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "42a99c61-739b-4a6f-9063-e3859dea5a78")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x04")
+    (at 381 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "48f9669c-9665-4bf3-b1d3-6fe4562c112c")
+    (property "Reference" "J4"
+      (at 381 38.099999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "DS3231 0x68"
+      (at 381 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+      (at 381 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "6e4a3e1a-0989-4a9f-a410-ce557fc7310c")
+    )
+    (pin "2"
+      (uuid "28434f69-707d-4b1d-a0ce-49496ac9b021")
+    )
+    (pin "3"
+      (uuid "93dfdf69-8216-4c56-8aa9-3779ac1e04d6")
+    )
+    (pin "4"
+      (uuid "4ea1c3e7-56ed-47fa-aca0-db9853d5be25")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 375.92 45.72)
+      (xy 368.3 45.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2ad1dd38-bfdf-4da1-8638-0a34f46e4f66")
+  )
+  (label "GND"
+    (at 368.3 45.72 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "086f277a-8664-4b14-adfe-523fe8e90e29")
+  )
+  (wire
+    (pts
+      (xy 375.92 48.26)
+      (xy 368.3 48.26)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c9be2f2d-decd-4004-a2b6-00b6edc4cc52")
+  )
+  (label "+3V3"
+    (at 368.3 48.26 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "11e26a58-3c9d-4e37-a8c6-a0682b2576c4")
+  )
+  (wire
+    (pts
+      (xy 375.92 50.8)
+      (xy 368.3 50.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4a1a8b13-2e09-4a25-9bb9-a79c3b7c29ac")
+  )
+  (label "I2C_SDA"
+    (at 368.3 50.8 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "86570c2b-8aea-41dc-b330-cea31bbb36eb")
+  )
+  (wire
+    (pts
+      (xy 375.92 53.34)
+      (xy 368.3 53.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a205a77a-2329-415b-951b-676cb219ab2c")
+  )
+  (label "I2C_SCL"
+    (at 368.3 53.34 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "b0320959-81b7-4fd9-9ee7-b467dd57c3bd")
+  )
+  (text "1 GND / 2 +3V3 / 3 SDA / 4 SCL : brochage cote PLATINE.\nAdapter les cables au brochage propre a chaque module.\nOLED toujours alimente ; extinction logicielle SSD1306.\nEmbase XH sur platine, boitier femelle a sertir cote cable (pas 2,50 mm)."
+    (at 190 72 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+      )
+      (justify left)
+    )
+    (uuid "ea196122-4f24-421d-9cdf-fdb5ee743da3")
+  )
+  (text "PRESENCE / RADIO / RESET"
+    (at 190 99 0)
+    (effects
+      (font
+        (size 2 2)
+      )
+      (justify left)
+    )
+    (uuid "92c97da0-fed8-4c86-9da8-5aeb204f78ea")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 223.52 114.3 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "75e4c6de-2279-42ca-afe6-2dda5496c107")
+    (property "Reference" "J5"
+      (at 223.52 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "AM312"
+      (at 223.52 106.67999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+      (at 223.52 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "790c203d-cfc5-421f-aeae-a9ba1e491197")
+    )
+    (pin "2"
+      (uuid "c20d503a-d5b6-432d-92ba-f3fc9a03e9e3")
+    )
+    (pin "3"
+      (uuid "9665b3ab-c786-472d-8017-8e8205b02c57")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 218.44 111.76)
+      (xy 210.82 111.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e535583c-7a31-43d6-a63a-e5763eb6043f")
+  )
+  (label "GND"
+    (at 210.82 111.76 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "4397bff5-a0e2-46ac-bd9a-c989acb7b86a")
+  )
+  (wire
+    (pts
+      (xy 218.44 114.3)
+      (xy 210.82 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6473a762-f25c-44ec-8987-f8486976b40d")
+  )
+  (label "+3V3"
+    (at 210.82 114.3 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "324d4d8d-e5d2-412c-af84-947257f8abb8")
+  )
+  (wire
+    (pts
+      (xy 218.44 116.84)
+      (xy 210.82 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "915b4cd9-3805-42c0-99fd-a23c2cda0f4d")
+  )
+  (label "PIR_ADC"
+    (at 210.82 116.84 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "eeaf7817-e435-453f-a6e8-a0a766f87aa2")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x05")
+    (at 302.26 114.3 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "edd28f07-23d7-48a8-af3e-8d47b5d6a7f6")
+    (property "Reference" "J6"
+      (at 302.26 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "HC-12"
+      (at 302.26 106.67999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 302.26 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "6b3ca30e-6152-434a-adfc-266f90fc4428")
+    )
+    (pin "2"
+      (uuid "623686a3-7ac3-4706-a6c7-bea0a0c1c36f")
+    )
+    (pin "3"
+      (uuid "db3db6af-3bfb-4729-ac4d-24086aa342c7")
+    )
+    (pin "4"
+      (uuid "79dfe651-71fe-4f31-80b9-a7c8f97ee88c")
+    )
+    (pin "5"
+      (uuid "0a468aad-ed77-4279-bcb3-b78eed80402d")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J6")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 297.18 109.22)
+      (xy 289.56 109.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4ba7657e-a542-4ccc-93f4-5fcf7462796f")
+  )
+  (label "+5V_STATION"
+    (at 289.56 109.22 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "96f60632-b6ff-411f-ab18-c2b17cdeb945")
+  )
+  (wire
+    (pts
+      (xy 297.18 111.76)
+      (xy 289.56 111.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5bb72dc8-1017-47fe-924c-c5c49bceb40d")
+  )
+  (label "GND"
+    (at 289.56 111.76 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "e2162fb1-022d-4107-87c4-0a31fc667a50")
+  )
+  (wire
+    (pts
+      (xy 297.18 114.3)
+      (xy 289.56 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4743d467-17c9-40e7-993c-9f25c1282f18")
+  )
+  (label "HC12_RXD"
+    (at 289.56 114.3 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "c57b1a8a-5689-43c3-802a-a8947b6a9e2d")
+  )
+  (wire
+    (pts
+      (xy 297.18 116.84)
+      (xy 289.56 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6ae14d9a-bf5f-4c60-8996-45532581867a")
+  )
+  (label "HC12_TXD"
+    (at 289.56 116.84 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "3e32a781-6bd3-4c32-82db-5b2425e00fa0")
+  )
+  (no_connect
+    (at 297.18 119.38)
+    (uuid "86002c30-c0b3-4fd0-9654-1bcc137e7819")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 381 114.3 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9115ba8f-05fd-4ff1-b9f7-7db4bf6f6d53")
+    (property "Reference" "J7"
+      (at 381 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "RESET externe (NO)"
+      (at 381 106.67999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+      (at 381 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "4c9368b8-d90a-4a30-9cb4-bb279e55cf0e")
+    )
+    (pin "2"
+      (uuid "422674a9-cc73-4c59-8bd6-92a5de923c0f")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J7")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 375.92 114.3)
+      (xy 368.3 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1c5c58d8-ad19-46f1-b62a-0804b322a8f4")
+  )
+  (label "GND"
+    (at 368.3 114.3 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "b5427a0b-c454-4d73-82c8-526e9376859d")
+  )
+  (wire
+    (pts
+      (xy 375.92 116.84)
+      (xy 368.3 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bfde6534-ec22-4c1f-86ef-a10140df3a2e")
+  )
+  (label "XIAO_EN"
+    (at 368.3 116.84 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "77404e81-fe6a-4725-bd6a-67cccc0ca7ff")
+  )
+  (text "PIR : D2/GPIO4 ADC1, seuil logiciel 2,4 V.\nHC12 : RXD <- GPIO21 TX ; TXD -> GPIO20 RX.\nJ6 : ordre des broches du HC12, SET laisse libre.\nRESET : bouton normalement ouvert entre EN et GND."
+    (at 190 144 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+      )
+      (justify left)
+    )
+    (uuid "d156e517-5d70-4535-81c1-0324682186fd")
+  )
+  (text "RESERVES VENT / PLUIE - CONNECTIQUE A DEFINIR"
+    (at 190 170 0)
+    (effects
+      (font
+        (size 2 2)
+      )
+      (justify left)
+    )
+    (uuid "826b27a7-1a6d-4f6a-b366-2a68dadfbf22")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 223.52 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "675cf00d-e443-459b-bb02-28f99abe8cbc")
+    (property "Reference" "J8"
+      (at 223.52 175.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Girouette (reserve)"
+      (at 223.52 177.79999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 223.52 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "60def7ed-290c-41e4-ab2f-a69d77a08e37")
+    )
+    (pin "2"
+      (uuid "7a4fdf83-481a-4033-9c0d-feea4ca9e5be")
+    )
+    (pin "3"
+      (uuid "290bdf8a-e094-4338-bf2d-cb248fc02291")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J8")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 218.44 182.88)
+      (xy 210.82 182.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d7fa5e41-6ff0-4ec0-84aa-8af28d8121e4")
+  )
+  (label "GND"
+    (at 210.82 182.88 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "c92dd77d-90ac-45b7-b425-fa1b56e1a4e3")
+  )
+  (wire
+    (pts
+      (xy 218.44 185.42)
+      (xy 210.82 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b1167488-20c6-47ab-b308-1a49f054b3e3")
+  )
+  (label "+3V3"
+    (at 210.82 185.42 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "5b237303-efd2-4921-afd5-29ab38bea14d")
+  )
+  (wire
+    (pts
+      (xy 218.44 187.96)
+      (xy 210.82 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "aec8ec8f-d004-47e6-88f6-287d35ef5918")
+  )
+  (label "WIND_DIR_ADC"
+    (at 210.82 187.96 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "c41aa4e2-5024-4502-a166-eb4e0d56339a")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 302.26 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d7ab20b9-1aaa-4cfd-871b-f5ab028acded")
+    (property "Reference" "J9"
+      (at 302.26 175.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Anemometre (reserve)"
+      (at 302.26 177.79999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 302.26 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "3fa4b0db-395c-46ef-8525-6c15e8468f8a")
+    )
+    (pin "2"
+      (uuid "42fac4f7-7115-4d67-ab73-d31b3a938c14")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J9")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 297.18 185.42)
+      (xy 289.56 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "948a750e-afa9-4897-8504-11fa829e7dc0")
+  )
+  (label "GND"
+    (at 289.56 185.42 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "88cfdd16-b2c1-4de5-927b-ff2c5c5b1f44")
+  )
+  (wire
+    (pts
+      (xy 297.18 187.96)
+      (xy 289.56 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e14ee73d-6012-45db-8541-e59505f14386")
+  )
+  (label "WIND_SPEED_CONTACT"
+    (at 289.56 187.96 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "6845d9ba-b2c1-4ee0-b8d9-804d7470c7f8")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 381 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3d137eaa-1550-4c10-bdfe-d6f458b54c52")
+    (property "Reference" "J10"
+      (at 381 175.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Pluie (reserve)"
+      (at 381 177.79999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 381 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "9a69dd32-ee13-4478-9cb5-eb17f11c2b82")
+    )
+    (pin "2"
+      (uuid "210ff8bf-b108-4deb-b9fe-fa3255caf0cd")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "J10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 375.92 185.42)
+      (xy 368.3 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "de1dc46a-bb9a-4fc5-910d-47e694916161")
+  )
+  (label "GND"
+    (at 368.3 185.42 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "3f598ba2-0da8-48a7-a6f7-1f5deb48b56a")
+  )
+  (wire
+    (pts
+      (xy 375.92 187.96)
+      (xy 368.3 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "71c8f4d2-d6d6-4d7b-9796-69e86c8a9ff9")
+  )
+  (label "RAIN_CONTACT"
+    (at 368.3 187.96 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify right)
+    )
+    (uuid "29c48b77-d2bb-451e-8d57-38f1462a8359")
+  )
+  (text "J8 : entree ADC <=3,3 V ; pont resistif a definir selon girouette.\nJ9/J10 : contacts secs vers GND, pull-up logiciel.\nCes reperes ne definissent PAS le brochage RJ11 du kit Gotronic.\nProtections / filtrage et calibration a definir avec les capteurs choisis."
+    (at 190 208 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+      )
+      (justify left)
+    )
+    (uuid "29f52aa3-9822-4308-8448-52b374ba744c")
+  )
+  (text "DECOUPLAGE LOCAL ET RAPPELS I2C"
+    (at 30 248 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left)
+    )
+    (uuid "98942898-92cd-4f87-802f-615e91fc2109")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 45.72 266.7 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3c16732d-81d2-4f01-8ed8-1e24f23a0519")
+    (property "Reference" "C1"
+      (at 49.53 265.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n XIAO"
+      (at 49.53 267.96999999999997 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 45.72 266.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "486a43bb-059f-454b-95da-4407c2cddb36")
+    )
+    (pin "2"
+      (uuid "a4df7abd-2810-422e-867f-487df94b1ed3")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "C1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 45.72 262.89)
+      (xy 45.72 255.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ba7ddfd8-6042-41c3-ae03-3ec2b46722a3")
+  )
+  (label "+3V3"
+    (at 45.72 255.27 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "3f5a5c56-ba2d-4a54-8e77-17cbc020642f")
+  )
+  (wire
+    (pts
+      (xy 45.72 270.51)
+      (xy 45.72 278.13)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7c83e815-ef49-4924-899a-40be0fa28e5d")
+  )
+  (label "GND"
+    (at 45.72 278.13 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "302bd03c-7f21-4322-81df-1595d3ea68c8")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 96.52 266.7 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "48c987de-b96a-406e-bd68-2e645fba0215")
+    (property "Reference" "C2"
+      (at 100.33 265.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10u XIAO"
+      (at 100.33 267.96999999999997 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 96.52 266.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "189d16f9-39e4-482f-8b6b-0be07971f039")
+    )
+    (pin "2"
+      (uuid "3e3494fa-3158-4a2c-a075-8048871cb865")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "C2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 96.52 262.89)
+      (xy 96.52 255.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4f85e1b6-ff89-4bbb-ab03-1ea66eef86be")
+  )
+  (label "+3V3"
+    (at 96.52 255.27 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "d8c97255-3aa9-4258-a585-5876e841f124")
+  )
+  (wire
+    (pts
+      (xy 96.52 270.51)
+      (xy 96.52 278.13)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ddd9c046-9831-43c0-b215-0d17d9d5aac7")
+  )
+  (label "GND"
+    (at 96.52 278.13 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "929b8707-3bf1-45cb-a882-22a2fd8c92b1")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 147.32 266.7 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6848db06-57b9-443f-8cb8-6734a19897a1")
+    (property "Reference" "C3"
+      (at 151.13 265.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n PIR"
+      (at 151.13 267.96999999999997 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 147.32 266.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "0c578333-c319-4e9b-997d-9b1fee320dbb")
+    )
+    (pin "2"
+      (uuid "46b96db9-0c4a-48e6-a92f-7f865f96ff64")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "C3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 147.32 262.89)
+      (xy 147.32 255.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "41bd9b10-fd18-4249-b4f8-8dbf1d9a0fe6")
+  )
+  (label "+3V3"
+    (at 147.32 255.27 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "6328dacc-937e-47fe-9fe7-a2e52c559e55")
+  )
+  (wire
+    (pts
+      (xy 147.32 270.51)
+      (xy 147.32 278.13)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "319d34b3-5aba-449f-a451-b96b78a261d1")
+  )
+  (label "GND"
+    (at 147.32 278.13 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "b7f86b84-1e05-43a7-b872-71c67fa95e3d")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 198.12 266.7 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1b8d9497-9ab9-4c91-975a-b88e6ea572f8")
+    (property "Reference" "C4"
+      (at 201.93 265.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100u HC12"
+      (at 201.93 267.96999999999997 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 198.12 266.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "9a7a555b-0266-4961-87b9-f6eb288bd0d7")
+    )
+    (pin "2"
+      (uuid "acf30db2-6138-44a6-bd70-dafa408766d3")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "C4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 198.12 262.89)
+      (xy 198.12 255.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ca22d461-8823-4afd-8037-cc5f3f9fd5f2")
+  )
+  (label "+5V_STATION"
+    (at 198.12 255.27 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "7cbef9b4-4985-48f7-9455-35abdd5840a9")
+  )
+  (wire
+    (pts
+      (xy 198.12 270.51)
+      (xy 198.12 278.13)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e9634b57-3fdc-4832-bc6f-4e4704037325")
+  )
+  (label "GND"
+    (at 198.12 278.13 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "69fd3955-5252-4a7e-88d5-5674d53427af")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 248.92 266.7 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "71a33768-749e-42e2-90a3-e66e3e077bac")
+    (property "Reference" "C5"
+      (at 252.73 265.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n HC12"
+      (at 252.73 267.96999999999997 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 248.92 266.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "4632271f-213f-47fa-bc4c-47cb1bce4e9c")
+    )
+    (pin "2"
+      (uuid "ffaeb204-c430-4b5e-9070-a0b71fed8495")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "C5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 248.92 262.89)
+      (xy 248.92 255.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1d84133c-7fd4-4a99-9783-2e30fd21ac83")
+  )
+  (label "+5V_STATION"
+    (at 248.92 255.27 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "c543eaf0-720d-47c9-b297-710f15b0687f")
+  )
+  (wire
+    (pts
+      (xy 248.92 270.51)
+      (xy 248.92 278.13)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b58dff37-92ce-46b0-970e-91c57c0be484")
+  )
+  (label "GND"
+    (at 248.92 278.13 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "15c9f589-44f7-4b29-be9c-2dac9a1962a0")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 302.26 241.3 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "dc86aedb-eaf4-4ea5-aef0-b81bbad43933")
+    (property "Reference" "R1"
+      (at 306.07 240.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "4k7 DNP"
+      (at 306.07 242.57000000000002 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 302.26 241.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "cd389a91-2c9d-43ee-b6c6-4ea51a3a0b09")
+    )
+    (pin "2"
+      (uuid "69b548ed-7026-4814-99ef-3942c171fb09")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 302.26 237.49)
+      (xy 302.26 229.87)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2cb87cc5-cc06-4038-bf82-f2b4b1035527")
+  )
+  (label "+3V3"
+    (at 302.26 229.87 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "0925c471-e34f-4bfa-bd5e-26a11f271b0a")
+  )
+  (wire
+    (pts
+      (xy 302.26 245.11)
+      (xy 302.26 252.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "82c4ba84-087c-439e-a057-17d468313b0c")
+  )
+  (label "I2C_SDA"
+    (at 302.26 252.73 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "975e4745-8699-4415-ba39-f7a93ac51969")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 353.06 241.3 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "8ed4581f-6c14-4b87-85ac-3fe7384da14b")
+    (property "Reference" "R2"
+      (at 356.87 240.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "4k7 DNP"
+      (at 356.87 242.57000000000002 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 353.06 241.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "24be2ba0-c1c5-441f-8c1b-fc61468b878b")
+    )
+    (pin "2"
+      (uuid "208af9f4-2fd6-4268-8ec6-778c707b68c2")
+    )
+    (instances
+      (project "weather-web-sensors-esp32-c3"
+        (path "/5d803962-81a0-4ace-8be3-bac71c4408ea"
+          (reference "R2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 353.06 237.49)
+      (xy 353.06 229.87)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f1f7a306-7df4-4a44-813d-a4f9fc04701d")
+  )
+  (label "+3V3"
+    (at 353.06 229.87 270)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "577041c9-ce18-4181-ad63-f775de856720")
+  )
+  (wire
+    (pts
+      (xy 353.06 245.11)
+      (xy 353.06 252.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c3ed4479-7ec9-4ca9-90bf-78d41421cd5b")
+  )
+  (label "I2C_SCL"
+    (at 353.06 252.73 90)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "a034f908-3232-4d77-9e66-805f8ea873d0")
+  )
+  (text "R1/R2 non montes par defaut : verifier les pull-up des modules.\nPull-up I2C vers 3,3 V. RTC : pile adaptee au circuit de charge."
+    (at 190 225 0)
+    (effects
+      (font
+        (size 1.0 1.0)
+      )
+      (justify left)
+    )
+    (uuid "80a97ae8-3a07-49fa-b0e0-d28021cff06b")
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+)

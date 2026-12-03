@@ -238,6 +238,39 @@ class MigrationTests(unittest.TestCase):
             display.poll()
             self.assertEqual(factory.call_count, 2)
 
+    def test_adc_presence_blanks_and_wakes_oled_without_supply_switch(self):
+        adc = Mock()
+        adc.read_uv.return_value = 0
+        with patch("app.display.ADC") as adc_class:
+            adc_class.return_value = adc
+            display = self.Display(None, presence_cfg={
+                "enabled": True, "input_mode": "adc", "pin": 4,
+                "threshold_volts": 2.4, "attenuation_db": 11, "hold_seconds": 1,
+            }, power_cfg={"enabled": False})
+            adc.atten.assert_called_once_with(adc_class.ATTN_11DB)
+            display.show_reading({"temperature_c": 20})
+            oled = FakeOLED.instances[-1]
+            Clock.now = 1100
+            display.poll()
+            self.assertIn(("poweroff", ()), oled.calls)
+            adc.read_uv.return_value = 2399000
+            display.poll()
+            self.assertFalse(display._visible)
+            adc.read_uv.return_value = 2400000
+            display.poll()
+            self.assertIn(("poweron", ()), oled.calls)
+            self.assertIs(oled, FakeOLED.instances[-1])
+            self.assertNotIn(2, Pin.pins)
+            display.suppress_presence_until_low()
+            Clock.now = 2200
+            display.poll()
+            self.assertFalse(display._visible)
+            adc.read_uv.return_value = 0
+            display.poll()
+            adc.read_uv.return_value = 3000000
+            display.poll()
+            self.assertTrue(display._visible)
+
     def test_web_preserves_weather_and_displays_energy(self):
         from app.web import render_html
         html = render_html({"temperature_c": 20, "energy_status": "ok",

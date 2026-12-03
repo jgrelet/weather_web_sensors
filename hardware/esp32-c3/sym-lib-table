@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "WeatherModules")(type "KiCad")(uri "${KIPRJMOD}/WeatherModules.kicad_sym")(options "")(descr "Prototype modules"))
+)

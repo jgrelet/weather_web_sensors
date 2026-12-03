@@ -11,15 +11,18 @@ SENSORS = {
         "height": 64,
         "boot_message_seconds": 2,
         "power": {
-            "enabled": True,
-            "pin": 2,  # D0; external pull-up required (boot strapping pin).
+            "enabled": False,  # OLED stays on the 3V3 rail; software blanking.
+            "pin": 2,  # Unused while power switching is disabled.
             "active_high": False,
             "startup_ms": 100,
             "retry_ms": 5000,
         },
         "presence_sensor": {
             "enabled": True,
-            "pin": 10,
+            "input_mode": "adc",
+            "pin": 4,  # D2 / ADC1_CH4; GPIO10 has no ADC.
+            "attenuation_db": 11,
+            "threshold_volts": 2.4,
             "pull": None,
             "hold_seconds": 20,
         },
@@ -49,7 +52,7 @@ SENSORS = {
     },
     "wind_speed": {
         "enabled": True,
-        "pin": 4,
+        "pin": 10,  # D10; moved to free ADC1 GPIO4 for AM312.
         "pull_up": True,
         "kmh_per_hz": 2.4,
     },
